@@ -1,7 +1,7 @@
 {
   "name": "yuri",
   "username": "@yuri__ono",
-  "bio": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo",
+  "bio": "欢迎互fo 11年 当朋友圈刷 发碎碎念 不聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
   "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
   "link": "",
   "avatar": "avatar/avatar.jpg",
@@ -10,9 +10,14 @@
   "bio_entities": {
     "mentions": [
       {
-        "end": 63,
-        "start": 53,
+        "end": 66,
+        "start": 56,
         "username": "Yuri__ovo"
+      },
+      {
+        "end": 81,
+        "start": 72,
+        "username": "Yuri_TvT"
       }
     ]
   },
