@@ -1,0 +1,259 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2126923119625715745",
+    "created_at": "2026-11-30T05:38:56.000Z",
+    "display_text_range": [
+      9,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T06:38:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127276168957374892"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1431237827656699908",
+          "start": 0,
+          "username": "XY16553"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127276168957374892",
+    "in_reply_to_user_id": "1431237827656699908",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127275731273339066",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@XY16553 收到"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2126923119625715745",
+        "created_at": "2026-11-30T05:38:56.000Z",
+        "display_text_range": [
+          9,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T06:38:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127276168957374892"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1431237827656699908",
+              "start": 0,
+              "username": "XY16553"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127276168957374892",
+        "in_reply_to_user_id": "1431237827656699908",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127275731273339066",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@XY16553 收到"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1431237827656699908",
+        "conversation_id": "2126923119625715745",
+        "created_at": "2026-11-30T05:37:11.000Z",
+        "display_text_range": [
+          11,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T06:37:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127275731273339066"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1967234748704862208",
+              "start": 0,
+              "username": "yuri__ono"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127275731273339066",
+        "in_reply_to_user_id": "1967234748704862208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126923119625715745",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuri__ono 2026年11月注册的直接拉黑就行了，没有正常人。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2127276168957374892",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1760,
+          "following_count": 1063,
+          "like_count": 8088,
+          "listed_count": 1,
+          "media_count": 183,
+          "tweet_count": 3412
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-27T12:51:20.000Z",
+        "description": "我歧视性少数\n\n我的电子宠物：@wn92987664\n\n我的日常帐号：@XiaoYi16553",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 15,
+                "username": "wn92987664"
+              },
+              {
+                "end": 47,
+                "start": 35,
+                "username": "XiaoYi16553"
+              }
+            ]
+          }
+        },
+        "id": "1431237827656699908",
+        "is_identity_verified": false,
+        "location": "X",
+        "most_recent_tweet_id": "2127275731273339066",
+        "name": "怡",
+        "pinned_tweet_id": "2124685028420698429",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1431237827656699908/1795528794",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126235039633711104/0rPv7_29_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 0,
+          "like_count": 0,
+          "listed_count": 0,
+          "media_count": 43,
+          "tweet_count": 1930
+        },
+        "url": "",
+        "username": "XY16553",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

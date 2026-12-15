@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2126948682671218863",
+    "created_at": "2026-11-29T07:57:37.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T08:57:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126948682671218863"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2089469609628082176",
+          "start": 3,
+          "username": "miasl03"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126948682671218863",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1250
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126396443380560135",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @miasl03: 男人就应该给老婆当狗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2126948682671218863",
+        "created_at": "2026-11-29T07:57:37.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T08:57:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126948682671218863"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2089469609628082176",
+              "start": 3,
+              "username": "miasl03"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126948682671218863",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1250
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126396443380560135",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @miasl03: 男人就应该给老婆当狗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089469609628082176",
+        "conversation_id": "2126396443380560135",
+        "created_at": "2026-11-27T19:23:13.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T20:23:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126396443380560135"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126396443380560135",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 246,
+          "impression_count": 172183,
+          "like_count": 7348,
+          "quote_count": 119,
+          "reply_count": 168,
+          "retweet_count": 1250
+        },
+        "reply_settings": "everyone",
+        "text": "男人就应该给老婆当狗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2126948682671218863",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1756,
+          "following_count": 1062,
+          "like_count": 8091,
+          "listed_count": 1,
+          "media_count": 183,
+          "tweet_count": 3393
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-17T21:49:49.000Z",
+        "description": "4i/s/妹1 160/95/21 esfp♏可以叫我念念^^\n小号：@miasnnw\n欢迎匿名提问呀https://t.co/xPXKthc9k7",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 35,
+                "username": "miasnnw"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "confess.ngl.link/mia98337",
+                "end": 74,
+                "expanded_url": "https://confess.ngl.link/mia98337",
+                "start": 51,
+                "url": "https://t.co/xPXKthc9k7"
+              }
+            ]
+          }
+        },
+        "id": "2089469609628082176",
+        "is_identity_verified": false,
+        "location": "广州，无🚪不扩列",
+        "most_recent_tweet_id": "2126930960826659230",
+        "name": "mia",
+        "pinned_tweet_id": "2114925785945694463",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089469609628082176/1787333903",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126764852140212224/7VL01LX7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1809,
+          "following_count": 43,
+          "like_count": 1221,
+          "listed_count": 2,
+          "media_count": 57,
+          "tweet_count": 958
+        },
+        "url": "",
+        "username": "miasl03",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

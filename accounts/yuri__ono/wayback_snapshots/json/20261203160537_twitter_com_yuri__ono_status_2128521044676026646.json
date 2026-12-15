@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2128382051426693400",
+    "created_at": "2026-12-03T16:05:37.000Z",
+    "display_text_range": [
+      9,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T17:05:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128521044676026646"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2105903326047170560",
+          "start": 0,
+          "username": "mnbz030"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128521044676026646",
+    "in_reply_to_user_id": "2105903326047170560",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128382051426693400",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mnbz030 笑死我了我肚子好痛。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2128382051426693400",
+        "created_at": "2026-12-03T16:05:37.000Z",
+        "display_text_range": [
+          9,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T17:05:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128521044676026646"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2105903326047170560",
+              "start": 0,
+              "username": "mnbz030"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128521044676026646",
+        "in_reply_to_user_id": "2105903326047170560",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128382051426693400",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mnbz030 笑死我了我肚子好痛。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105903326047170560",
+        "conversation_id": "2128382051426693400",
+        "created_at": "2026-12-03T06:53:19.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T07:53:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128382051426693400"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128382051426693400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 51,
+          "impression_count": 115080,
+          "like_count": 1023,
+          "quote_count": 8,
+          "reply_count": 120,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "吐槽一下前段时间我性压抑蹦出一个奇思妙想，去俱乐部找个陪玩不用对方刻意骂我，只需要把板板改成贱母狗这样叫我就好，我可以加钱，终于有人接了之后我满怀期待打了一把结果对方一直叫贼母狗，我好崩溃…光知道卡普通话标准忘记卡文盲了，我真的特别崩溃，我让他不要叫了，他问为什么不要叫了贼母狗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 55,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 80,
+                "start": 71,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 96,
+                "start": 86,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2128521044676026646",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1760,
+          "following_count": 1063,
+          "like_count": 8147,
+          "listed_count": 1,
+          "media_count": 188,
+          "tweet_count": 3442
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-02T06:12:20.000Z",
+        "description": "我变成现在这样都怪原生家庭，古早虐文，我碰到的每一个男人，但不能怪我",
+        "id": "2105903326047170560",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128450658957463757",
+        "name": "固执",
+        "pinned_tweet_id": "2127700814911455742",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105903326047170560/1790921903",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105905858614112256/9FUkStjQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1690,
+          "following_count": 0,
+          "like_count": 26,
+          "listed_count": 1,
+          "media_count": 4,
+          "tweet_count": 139
+        },
+        "url": "",
+        "username": "mnbz030",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

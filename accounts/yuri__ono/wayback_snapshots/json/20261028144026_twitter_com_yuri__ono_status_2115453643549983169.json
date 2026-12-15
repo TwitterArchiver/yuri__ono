@@ -1,0 +1,421 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "id": "1280550787207147521",
+          "name": "Arts & culture"
+        }
+      },
+      {
+        "domain": {
+          "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+          "id": "66",
+          "name": "Interests and Hobbies Category"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "description": "Cosplay",
+          "id": "1047106191829028865",
+          "name": "Cosplay"
+        }
+      }
+    ],
+    "conversation_id": "2115453643549983169",
+    "created_at": "2026-10-28T14:40:26.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-28T15:40:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115453643549983169"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2052175511988609024",
+          "start": 3,
+          "username": "kawaiiiwanqwq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115453643549983169",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115294917119336502",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kawaiiiwanqwq: 有没有人想和我扩列！˙˖Ი𐑼⋆🍰\n\n来自🇨🇳 喜欢COSPLAY 二次元 萌物\n日/韩/美/国漫都看，很混杂\n我喜欢七海千秋和路飞！💛\n（。•ω -)ε •  。）欢迎宝宝们和我扩列/交朋友，我会很开心！\nDM只要是正常人都会回复。\n拒接任…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2115294863704961024",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVsJeKJXsAAjAhX.jpg",
+        "width": 1364
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2115294863700770816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVsJeKIXwAAi9Sk.jpg",
+        "width": 1366
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2115294863696523264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVsJeKHW8AAzczv.jpg",
+        "width": 1182
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2115294863696470016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVsJeKHWIAAb06E.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2115453643549983169",
+        "created_at": "2026-10-28T14:40:26.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T15:40:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115453643549983169"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2052175511988609024",
+              "start": 3,
+              "username": "kawaiiiwanqwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115453643549983169",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115294917119336502",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kawaiiiwanqwq: 有没有人想和我扩列！˙˖Ი𐑼⋆🍰\n\n来自🇨🇳 喜欢COSPLAY 二次元 萌物\n日/韩/美/国漫都看，很混杂\n我喜欢七海千秋和路飞！💛\n（。•ω -)ε •  。）欢迎宝宝们和我扩列/交朋友，我会很开心！\nDM只要是正常人都会回复。\n拒接任…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115294863704961024",
+            "3_2115294863700770816",
+            "3_2115294863696523264",
+            "3_2115294863696470016"
+          ]
+        },
+        "author_id": "2052175511988609024",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "1280550787207147521",
+              "name": "Arts & culture"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Cosplay",
+              "id": "1047106191829028865",
+              "name": "Cosplay"
+            }
+          }
+        ],
+        "conversation_id": "2115294917119336502",
+        "created_at": "2026-10-28T04:09:43.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T05:09:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115294917119336502"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iXzyRHegj4",
+              "end": 155,
+              "expanded_url": "https://x.com/kawaiiiwanqwq/status/2115294917119336502/photo/1",
+              "media_key": "3_2115294863704961024",
+              "start": 132,
+              "url": "https://t.co/iXzyRHegj4"
+            },
+            {
+              "display_url": "pic.x.com/iXzyRHegj4",
+              "end": 155,
+              "expanded_url": "https://x.com/kawaiiiwanqwq/status/2115294917119336502/photo/1",
+              "media_key": "3_2115294863700770816",
+              "start": 132,
+              "url": "https://t.co/iXzyRHegj4"
+            },
+            {
+              "display_url": "pic.x.com/iXzyRHegj4",
+              "end": 155,
+              "expanded_url": "https://x.com/kawaiiiwanqwq/status/2115294917119336502/photo/1",
+              "media_key": "3_2115294863696523264",
+              "start": 132,
+              "url": "https://t.co/iXzyRHegj4"
+            },
+            {
+              "display_url": "pic.x.com/iXzyRHegj4",
+              "end": 155,
+              "expanded_url": "https://x.com/kawaiiiwanqwq/status/2115294917119336502/photo/1",
+              "media_key": "3_2115294863696470016",
+              "start": 132,
+              "url": "https://t.co/iXzyRHegj4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115294917119336502",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115294863704961024"
+          },
+          {
+            "media_key": "3_2115294863700770816"
+          },
+          {
+            "media_key": "3_2115294863696523264"
+          },
+          {
+            "media_key": "3_2115294863696470016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 55,
+          "impression_count": 22104,
+          "like_count": 499,
+          "quote_count": 0,
+          "reply_count": 299,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "有没有人想和我扩列！˙˖Ი𐑼⋆🍰\n\n来自🇨🇳 喜欢COSPLAY 二次元 萌物\n日/韩/美/国漫都看，很混杂\n我喜欢七海千秋和路飞！💛\n（。•ω -)ε •  。）欢迎宝宝们和我扩列/交朋友，我会很开心！\nDM只要是正常人都会回复。\n拒接任何一切怪叔叔骚扰我。。 https://t.co/iXzyRHegj4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2115453643549983169",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1675,
+          "following_count": 1026,
+          "like_count": 6778,
+          "listed_count": 1,
+          "media_count": 162,
+          "tweet_count": 3013
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-06T23:58:37.000Z",
+        "description": "(՞⸝⸝o̴̶̷̥᷅ ̫ o̴̶̷̥᷅⸝⸝՞)我叫MOMOBAN（晚晚！）记录日常Ⱄⱄ\n“晚晚酱?” “は一い在~!✧ (🫶🏻 ' ') “你喜欢什么?”\n“比起任何人 我!更!喜!欢!My Melo(ノ ́ヮ ́)ノ♥*”\n🍓 ₊⁺ ♡̴₊⁺ ₊⁺ ♡̴₊⁺ ₊⁺ ♡̴₊⁺ ～🚫存我照片，我会很生气",
+        "id": "2052175511988609024",
+        "is_identity_verified": false,
+        "location": "18↓ (U U )❍ 🇨🇳",
+        "most_recent_tweet_id": "2115294917119336502",
+        "name": "モモ晚🍓🎀",
+        "pinned_tweet_id": "2081565901485424954",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2052175511988609024/1779952960",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115293669292908544/4QukH63S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1525,
+          "following_count": 128,
+          "like_count": 3412,
+          "listed_count": 2,
+          "media_count": 42,
+          "tweet_count": 155
+        },
+        "url": "",
+        "username": "kawaiiiwanqwq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

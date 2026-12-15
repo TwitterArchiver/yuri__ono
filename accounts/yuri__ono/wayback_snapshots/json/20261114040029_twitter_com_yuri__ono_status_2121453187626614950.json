@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2121142646601310462",
+    "created_at": "2026-11-14T04:00:29.000Z",
+    "display_text_range": [
+      15,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T05:00:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121453187626614950"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2058319321441411072",
+          "start": 0,
+          "username": "7oveforever14"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121453187626614950",
+    "in_reply_to_user_id": "2058319321441411072",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121142646601310462",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@7oveforever14 你声音好萌。"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 22106,
+        "height": 988,
+        "media_key": "13_2121142600329568256",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121142600329568256/img/BO0SNMKxv5l3c0nr.jpg",
+        "public_metrics": {
+          "view_count": 168
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121142600329568256/vid/avc1/320x438/1L69m1GL9-sz5HDG.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121142600329568256/vid/avc1/480x658/Zsa56BTxwEzB8tW0.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121142600329568256/vid/avc1/720x988/LdqK0lcVD00uX5pX.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121142600329568256/pl/lEO7XPBWGbc3E7C8.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2121142646601310462",
+        "created_at": "2026-11-14T04:00:29.000Z",
+        "display_text_range": [
+          15,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T05:00:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121453187626614950"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2058319321441411072",
+              "start": 0,
+              "username": "7oveforever14"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121453187626614950",
+        "in_reply_to_user_id": "2058319321441411072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121142646601310462",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@7oveforever14 你声音好萌。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121142600329568256"
+          ]
+        },
+        "author_id": "2058319321441411072",
+        "conversation_id": "2121142646601310462",
+        "created_at": "2026-11-13T07:26:30.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T08:26:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121142646601310462"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ORB0HQzaGq",
+              "end": 29,
+              "expanded_url": "https://x.com/7oveforever14/status/2121142646601310462/video/1",
+              "media_key": "13_2121142600329568256",
+              "start": 6,
+              "url": "https://t.co/ORB0HQzaGq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121142646601310462",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121142600329568256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 540,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这好搞笑啊 https://t.co/ORB0HQzaGq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2121453187626614950",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1751,
+          "following_count": 1055,
+          "like_count": 7422,
+          "listed_count": 1,
+          "media_count": 172,
+          "tweet_count": 3169
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-23T22:54:47.000Z",
+        "description": "ip意大利 水瓶座 isfp-t冒险家 \n09 0211 17 已工作异性恋\n今日方知我是我\n用文字表达自己\n可以以此了解我\n下方匿名问答互动：\nhttps://t.co/HhgNZjxcBt",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ovo41845",
+                "end": 96,
+                "expanded_url": "https://ngl.link/ovo41845",
+                "start": 73,
+                "url": "https://t.co/HhgNZjxcBt"
+              }
+            ]
+          }
+        },
+        "id": "2058319321441411072",
+        "is_identity_verified": false,
+        "location": "你家门口",
+        "most_recent_tweet_id": "2121382660522037665",
+        "name": "ovo",
+        "pinned_tweet_id": "2060169756691353744",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2058319321441411072/1780748753",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2063236660062543872/PWeiXiaZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1213,
+          "following_count": 367,
+          "like_count": 3418,
+          "listed_count": 4,
+          "media_count": 655,
+          "tweet_count": 7327
+        },
+        "url": "",
+        "username": "7oveforever14",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

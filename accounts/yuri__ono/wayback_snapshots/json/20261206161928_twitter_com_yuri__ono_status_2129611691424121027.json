@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2129408783801782341",
+    "created_at": "2026-12-06T16:19:28.000Z",
+    "display_text_range": [
+      11,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T17:19:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129611691424121027"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1903605425586728960",
+          "start": 0,
+          "username": "WaKami666"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129611691424121027",
+    "in_reply_to_user_id": "1903605425586728960",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129408783801782341",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@WaKami666 好美呀"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 4866,
+        "height": 1280,
+        "media_key": "13_2129408759445553152",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129408759445553152/img/H54B6_B9qWQowuIi.jpg",
+        "public_metrics": {
+          "view_count": 175
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129408759445553152/vid/avc1/320x568/ijl6kKABngCXTxmH.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129408759445553152/vid/avc1/480x852/zlhND9LKOn_vDI65.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2129408759445553152/vid/avc1/720x1280/wArSPfxhFr8HlzMD.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2129408759445553152/pl/ll_Z3rVCFKC9qnus.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2129408783801782341",
+        "created_at": "2026-12-06T16:19:28.000Z",
+        "display_text_range": [
+          11,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T17:19:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129611691424121027"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1903605425586728960",
+              "start": 0,
+              "username": "WaKami666"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129611691424121027",
+        "in_reply_to_user_id": "1903605425586728960",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129408783801782341",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@WaKami666 好美呀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2129408759445553152"
+          ]
+        },
+        "author_id": "1903605425586728960",
+        "conversation_id": "2129408783801782341",
+        "created_at": "2026-12-06T02:53:11.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T03:53:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129408783801782341"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pisLzzHdXs",
+              "end": 29,
+              "expanded_url": "https://x.com/WaKami666/status/2129408783801782341/video/1",
+              "media_key": "13_2129408759445553152",
+              "start": 6,
+              "url": "https://t.co/pisLzzHdXs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129408783801782341",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2129408759445553152"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 817,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好大的雪啊 https://t.co/pisLzzHdXs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 不聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 56,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 81,
+                "start": 72,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 97,
+                "start": 87,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2129611691424121027",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1765,
+          "following_count": 1065,
+          "like_count": 8433,
+          "listed_count": 1,
+          "media_count": 193,
+          "tweet_count": 3521
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-03-23T00:31:33.000Z",
+        "description": "痛苦如影随形",
+        "id": "1903605425586728960",
+        "is_identity_verified": false,
+        "location": "Sydney, New South Wales",
+        "most_recent_tweet_id": "2129603486702797112",
+        "name": "烨",
+        "pinned_tweet_id": "2050453320406544883",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1903605425586728960/1742691461",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088469582990413824/ctj4W9mY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 143,
+          "following_count": 78,
+          "like_count": 1238,
+          "listed_count": 0,
+          "media_count": 57,
+          "tweet_count": 431
+        },
+        "url": "",
+        "username": "WaKami666",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

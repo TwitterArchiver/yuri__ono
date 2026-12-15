@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2121451513839251699",
+    "created_at": "2026-11-14T03:53:50.000Z",
+    "display_text_range": [
+      0,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T04:53:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121451513839251699"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2021218482252103680",
+          "start": 3,
+          "username": "n_4vx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121451513839251699",
+    "lang": "ar",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 857
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120978960440021487",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @n_4vx: اللزبيان الي تحب الـ BL وتكره الـ GL \nعطيني يدك وخليني اصارحك انك ممحونه ,ستريت"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2121451513839251699",
+        "created_at": "2026-11-14T03:53:50.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T04:53:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121451513839251699"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2021218482252103680",
+              "start": 3,
+              "username": "n_4vx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121451513839251699",
+        "lang": "ar",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 857
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120978960440021487",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @n_4vx: اللزبيان الي تحب الـ BL وتكره الـ GL \nعطيني يدك وخليني اصارحك انك ممحونه ,ستريت"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2021218482252103680",
+        "conversation_id": "2120978960440021487",
+        "created_at": "2026-11-12T20:36:04.000Z",
+        "display_text_range": [
+          0,
+          79
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T21:36:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120978960440021487"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120978960440021487",
+        "lang": "ar",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 727,
+          "impression_count": 599082,
+          "like_count": 12184,
+          "quote_count": 114,
+          "reply_count": 143,
+          "retweet_count": 857
+        },
+        "reply_settings": "everyone",
+        "text": "اللزبيان الي تحب الـ BL وتكره الـ GL \nعطيني يدك وخليني اصارحك انك ممحونه ,ستريت"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2121451513839251699",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1751,
+          "following_count": 1055,
+          "like_count": 7397,
+          "listed_count": 1,
+          "media_count": 171,
+          "tweet_count": 3164
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-10T13:44:35.000Z",
+        "description": "ما ابغا نقاش عقولكم متنيجه\n#kapookciize #oombam #LMSY #NileNamwan",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 39,
+                "start": 27,
+                "tag": "kapookciize"
+              },
+              {
+                "end": 47,
+                "start": 40,
+                "tag": "oombam"
+              },
+              {
+                "end": 53,
+                "start": 48,
+                "tag": "LMSY"
+              },
+              {
+                "end": 65,
+                "start": 54,
+                "tag": "NileNamwan"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "tellonym.me/4vvivv4",
+                "end": 23,
+                "expanded_url": "https://tellonym.me/4vvivv4",
+                "start": 0,
+                "url": "https://t.co/X1m43d17gT"
+              }
+            ]
+          }
+        },
+        "id": "2021218482252103680",
+        "is_identity_verified": false,
+        "location": "الرياض",
+        "most_recent_tweet_id": "2121364404151238720",
+        "name": "موج",
+        "pinned_tweet_id": "2114330239031517505",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2021218482252103680/1794166881",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120794043504381952/I4J-ZTC4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 199,
+          "following_count": 61,
+          "like_count": 7365,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 647
+        },
+        "url": "https://t.co/X1m43d17gT",
+        "username": "n_4vx",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2128100494145163319",
+    "created_at": "2026-12-06T16:20:29.000Z",
+    "display_text_range": [
+      25,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T17:20:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129611948287467984"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2100497470359003136",
+          "start": 0,
+          "username": "kkkissmysoul"
+        },
+        {
+          "end": 24,
+          "id": "1788026680889802752",
+          "start": 14,
+          "username": "suuulii99"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129611948287467984",
+    "in_reply_to_user_id": "2100497470359003136",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128100494145163319",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@kkkissmysoul @suuulii99 我就很喜欢喊哥哥。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2128100494145163319",
+        "created_at": "2026-12-06T16:20:29.000Z",
+        "display_text_range": [
+          25,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T17:20:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129611948287467984"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2100497470359003136",
+              "start": 0,
+              "username": "kkkissmysoul"
+            },
+            {
+              "end": 24,
+              "id": "1788026680889802752",
+              "start": 14,
+              "username": "suuulii99"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129611948287467984",
+        "in_reply_to_user_id": "2100497470359003136",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128100494145163319",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kkkissmysoul @suuulii99 我就很喜欢喊哥哥。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2100497470359003136",
+        "conversation_id": "2128100494145163319",
+        "created_at": "2026-12-02T12:14:30.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T13:14:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128100494145163319"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128100494145163319",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 13144,
+          "like_count": 268,
+          "quote_count": 11,
+          "reply_count": 14,
+          "retweet_count": 22
+        },
+        "reply_settings": "everyone",
+        "text": "哥哥就是世界上最骚的称呼。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 不聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 56,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 81,
+                "start": 72,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 97,
+                "start": 87,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2129611948287467984",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1765,
+          "following_count": 1065,
+          "like_count": 8436,
+          "listed_count": 1,
+          "media_count": 193,
+          "tweet_count": 3523
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-17T08:11:16.000Z",
+        "description": "170/53\n记录一些xp碎碎念～\n不准搬运🚫\n不看评论只看私信",
+        "id": "2100497470359003136",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129476004871840178",
+        "name": "kismet.",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100498296985051136/8wvU0LgX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 439,
+          "following_count": 27,
+          "like_count": 926,
+          "listed_count": 1,
+          "media_count": 6,
+          "tweet_count": 310
+        },
+        "url": "",
+        "username": "kkkissmysoul",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-08T02:02:47.000Z",
+        "description": "先看置顶｜低精力不闲聊\n提问箱⬇️｜猫咪叫早早\nhttps://t.co/Y9SHFTfK3H",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/suuuli25",
+                "end": 47,
+                "expanded_url": "https://ngl.link/suuuli25",
+                "start": 24,
+                "url": "https://t.co/Y9SHFTfK3H"
+              }
+            ]
+          }
+        },
+        "id": "1788026680889802752",
+        "is_identity_verified": false,
+        "location": "🐈",
+        "most_recent_tweet_id": "2129588564191302102",
+        "name": "一粒椰蓉",
+        "pinned_tweet_id": "2063307593536438679",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1788026680889802752/1780400513",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128520689896611840/URnK4ZY4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2747,
+          "following_count": 277,
+          "like_count": 49089,
+          "listed_count": 5,
+          "media_count": 572,
+          "tweet_count": 5517
+        },
+        "url": "",
+        "username": "suuulii99",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

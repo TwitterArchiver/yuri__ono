@@ -1,0 +1,271 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2121124115348431108",
+    "created_at": "2026-11-14T03:53:31.000Z",
+    "display_text_range": [
+      10,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T04:53:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121451435485540587"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "50204399",
+          "start": 0,
+          "username": "jboberto"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121451435485540587",
+    "in_reply_to_user_id": "50204399",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121124115348431108",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jboberto 超级可爱的身材啊。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 786,
+        "media_key": "3_2121124109027565569",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-_I5Ma4AERcGw.png",
+        "width": 586
+      },
+      {
+        "height": 788,
+        "media_key": "3_2121124109023432704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-_I5Lb0AAy9Vy.png",
+        "width": 583
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2121124115348431108",
+        "created_at": "2026-11-14T03:53:31.000Z",
+        "display_text_range": [
+          10,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T04:53:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121451435485540587"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "50204399",
+              "start": 0,
+              "username": "jboberto"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121451435485540587",
+        "in_reply_to_user_id": "50204399",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121124115348431108",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jboberto 超级可爱的身材啊。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121124109027565569",
+            "3_2121124109023432704"
+          ]
+        },
+        "author_id": "50204399",
+        "conversation_id": "2121124115348431108",
+        "created_at": "2026-11-13T06:12:52.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T07:12:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121124115348431108"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LPaCGMJe8M",
+              "end": 59,
+              "expanded_url": "https://x.com/jboberto/status/2121124115348431108/photo/1",
+              "media_key": "3_2121124109027565569",
+              "start": 36,
+              "url": "https://t.co/LPaCGMJe8M"
+            },
+            {
+              "display_url": "pic.x.com/LPaCGMJe8M",
+              "end": 59,
+              "expanded_url": "https://x.com/jboberto/status/2121124115348431108/photo/2",
+              "media_key": "3_2121124109023432704",
+              "start": 36,
+              "url": "https://t.co/LPaCGMJe8M"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121124115348431108",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121124109027565569"
+          },
+          {
+            "media_key": "3_2121124109023432704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1853,
+          "impression_count": 5515594,
+          "like_count": 29054,
+          "quote_count": 863,
+          "reply_count": 493,
+          "retweet_count": 528
+        },
+        "reply_settings": "everyone",
+        "text": "アプリで会った人に\nデブは無理だよ〜ごめんね〜\nって帰られました、、、 https://t.co/LPaCGMJe8M"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2121451435485540587",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1751,
+          "following_count": 1055,
+          "like_count": 7395,
+          "listed_count": 1,
+          "media_count": 171,
+          "tweet_count": 3163
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2009-06-24T03:44:46.000Z",
+        "description": "顔出しうらあか｜ぽちゃです",
+        "id": "50204399",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121408531480064510",
+        "name": "めしあちゃん",
+        "pinned_tweet_id": "2099370269030879472",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068506362355838976/Sr01ykSd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3820,
+          "following_count": 5,
+          "like_count": 0,
+          "listed_count": 16,
+          "media_count": 62,
+          "tweet_count": 158
+        },
+        "url": "",
+        "username": "jboberto",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

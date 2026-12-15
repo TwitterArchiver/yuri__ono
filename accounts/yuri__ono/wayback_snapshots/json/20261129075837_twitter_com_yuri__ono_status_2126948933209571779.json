@@ -1,0 +1,400 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126553803080237056"
+      ],
+      "media_source_tweet_id": [
+        "2126553833312805285"
+      ]
+    },
+    "author_id": "1967234748704862208",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2126948933209571779",
+    "created_at": "2026-11-29T07:58:37.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T08:58:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126948933209571779"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2002201786518810624",
+          "start": 3,
+          "username": "L574222968147"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pqwptcdyR3",
+          "end": 65,
+          "expanded_url": "https://x.com/L574222968147/status/2126553833312805285/photo/1",
+          "media_key": "3_2126553803080237056",
+          "start": 42,
+          "url": "https://t.co/pqwptcdyR3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126948933209571779",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126553803080237056"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 293
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126553833312805285",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @L574222968147: 非常治愈两性关系的一句话\n\n建议大家反复观看 https://t.co/pqwptcdyR3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1709,
+        "media_key": "3_2126553803080237056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYMJarxagAAvq5j.jpg",
+        "width": 1290
+      },
+      {
+        "height": 1721,
+        "media_key": "3_2126553802811830272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYMJaqxa8AAzhg8.jpg",
+        "width": 1290
+      },
+      {
+        "height": 1728,
+        "media_key": "3_2126553802816073728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYMJaqybsAA1XXp.jpg",
+        "width": 1290
+      },
+      {
+        "height": 1717,
+        "media_key": "3_2126553803084443648",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYMJaryasAA6oEZ.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126553803080237056"
+          ],
+          "media_source_tweet_id": [
+            "2126553833312805285"
+          ]
+        },
+        "author_id": "1967234748704862208",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2126948933209571779",
+        "created_at": "2026-11-29T07:58:37.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T08:58:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126948933209571779"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2002201786518810624",
+              "start": 3,
+              "username": "L574222968147"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pqwptcdyR3",
+              "end": 65,
+              "expanded_url": "https://x.com/L574222968147/status/2126553833312805285/photo/1",
+              "media_key": "3_2126553803080237056",
+              "start": 42,
+              "url": "https://t.co/pqwptcdyR3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126948933209571779",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126553803080237056"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 293
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126553833312805285",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @L574222968147: 非常治愈两性关系的一句话\n\n建议大家反复观看 https://t.co/pqwptcdyR3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126553803080237056",
+            "3_2126553802811830272",
+            "3_2126553802816073728",
+            "3_2126553803084443648"
+          ]
+        },
+        "author_id": "2002201786518810624",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2126553833312805285",
+        "created_at": "2026-11-28T05:48:37.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T06:48:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126553833312805285"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pqwptcdyR3",
+              "end": 46,
+              "expanded_url": "https://x.com/L574222968147/status/2126553833312805285/photo/1",
+              "media_key": "3_2126553803080237056",
+              "start": 23,
+              "url": "https://t.co/pqwptcdyR3"
+            },
+            {
+              "display_url": "pic.x.com/pqwptcdyR3",
+              "end": 46,
+              "expanded_url": "https://x.com/L574222968147/status/2126553833312805285/photo/2",
+              "media_key": "3_2126553802811830272",
+              "start": 23,
+              "url": "https://t.co/pqwptcdyR3"
+            },
+            {
+              "display_url": "pic.x.com/pqwptcdyR3",
+              "end": 46,
+              "expanded_url": "https://x.com/L574222968147/status/2126553833312805285/photo/3",
+              "media_key": "3_2126553802816073728",
+              "start": 23,
+              "url": "https://t.co/pqwptcdyR3"
+            },
+            {
+              "display_url": "pic.x.com/pqwptcdyR3",
+              "end": 46,
+              "expanded_url": "https://x.com/L574222968147/status/2126553833312805285/photo/4",
+              "media_key": "3_2126553803084443648",
+              "start": 23,
+              "url": "https://t.co/pqwptcdyR3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126553833312805285",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126553803080237056"
+          },
+          {
+            "media_key": "3_2126553802811830272"
+          },
+          {
+            "media_key": "3_2126553802816073728"
+          },
+          {
+            "media_key": "3_2126553803084443648"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 973,
+          "impression_count": 340470,
+          "like_count": 3052,
+          "quote_count": 35,
+          "reply_count": 82,
+          "retweet_count": 293
+        },
+        "reply_settings": "everyone",
+        "text": "非常治愈两性关系的一句话\n\n建议大家反复观看 https://t.co/pqwptcdyR3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2126948933209571779",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1756,
+          "following_count": 1062,
+          "like_count": 8095,
+          "listed_count": 1,
+          "media_count": 183,
+          "tweet_count": 3397
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-20T02:18:12.000Z",
+        "description": "04毕业｜AI行业先驱者\n国内漫剧头部经营者\n加油遇见更好的自己\n关注我，每日提升你的认知",
+        "id": "2002201786518810624",
+        "is_identity_verified": false,
+        "location": "中国香港",
+        "most_recent_tweet_id": "2126940565745144197",
+        "name": "努力的L先生",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2002201786518810624/1794657146",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116737573959987200/0OfZALV1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5404,
+          "following_count": 4132,
+          "like_count": 11511,
+          "listed_count": 1,
+          "media_count": 475,
+          "tweet_count": 4101
+        },
+        "url": "",
+        "username": "L574222968147",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

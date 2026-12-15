@@ -1,0 +1,469 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121678634058481664",
+        "3_2121678671811391488",
+        "3_2121678703713275905"
+      ],
+      "media_source_tweet_id": [
+        "2121678731781554244",
+        "2121678731781554244",
+        "2121678731781554244"
+      ]
+    },
+    "author_id": "1967234748704862208",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2121978141032006111",
+    "created_at": "2026-11-15T14:46:27.000Z",
+    "display_text_range": [
+      0,
+      88
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T15:46:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121978141032006111"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1854121961145749515",
+          "start": 3,
+          "username": "XXXStarks1017"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/pu71fdakYH",
+          "end": 88,
+          "expanded_url": "https://x.com/XXXStarks1017/status/2121678731781554244/photo/1",
+          "media_key": "3_2121678634058481664",
+          "start": 65,
+          "url": "https://t.co/pu71fdakYH"
+        },
+        {
+          "display_url": "pic.x.com/pu71fdakYH",
+          "end": 88,
+          "expanded_url": "https://x.com/XXXStarks1017/status/2121678731781554244/photo/2",
+          "media_key": "3_2121678671811391488",
+          "start": 65,
+          "url": "https://t.co/pu71fdakYH"
+        },
+        {
+          "display_url": "pic.x.com/pu71fdakYH",
+          "end": 88,
+          "expanded_url": "https://x.com/XXXStarks1017/status/2121678731781554244/photo/3",
+          "media_key": "3_2121678703713275905",
+          "start": 65,
+          "url": "https://t.co/pu71fdakYH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121978141032006111",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2121678634058481664"
+      },
+      {
+        "media_key": "3_2121678671811391488"
+      },
+      {
+        "media_key": "3_2121678703713275905"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15797
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121678731781554244",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @XXXStarks1017: \"Money doesn't buy happiness\"\n\nMe with money: https://t.co/pu71fdakYH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 949,
+        "media_key": "3_2121678634058481664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXG3ef6XgAAoYTc.jpg",
+        "width": 1179
+      },
+      {
+        "height": 956,
+        "media_key": "3_2121678671811391488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXG3gsjXMAAtaOs.jpg",
+        "width": 1179
+      },
+      {
+        "height": 1186,
+        "media_key": "3_2121678703713275905",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXG3ijZXUAE-BKC.jpg",
+        "width": 1179
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121678634058481664",
+            "3_2121678671811391488",
+            "3_2121678703713275905"
+          ],
+          "media_source_tweet_id": [
+            "2121678731781554244",
+            "2121678731781554244",
+            "2121678731781554244"
+          ]
+        },
+        "author_id": "1967234748704862208",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121978141032006111",
+        "created_at": "2026-11-15T14:46:27.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T15:46:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121978141032006111"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1854121961145749515",
+              "start": 3,
+              "username": "XXXStarks1017"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/pu71fdakYH",
+              "end": 88,
+              "expanded_url": "https://x.com/XXXStarks1017/status/2121678731781554244/photo/1",
+              "media_key": "3_2121678634058481664",
+              "start": 65,
+              "url": "https://t.co/pu71fdakYH"
+            },
+            {
+              "display_url": "pic.x.com/pu71fdakYH",
+              "end": 88,
+              "expanded_url": "https://x.com/XXXStarks1017/status/2121678731781554244/photo/2",
+              "media_key": "3_2121678671811391488",
+              "start": 65,
+              "url": "https://t.co/pu71fdakYH"
+            },
+            {
+              "display_url": "pic.x.com/pu71fdakYH",
+              "end": 88,
+              "expanded_url": "https://x.com/XXXStarks1017/status/2121678731781554244/photo/3",
+              "media_key": "3_2121678703713275905",
+              "start": 65,
+              "url": "https://t.co/pu71fdakYH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121978141032006111",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2121678634058481664"
+          },
+          {
+            "media_key": "3_2121678671811391488"
+          },
+          {
+            "media_key": "3_2121678703713275905"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15797
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121678731781554244",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @XXXStarks1017: \"Money doesn't buy happiness\"\n\nMe with money: https://t.co/pu71fdakYH"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121678634058481664",
+            "3_2121678671811391488",
+            "3_2121678703713275905"
+          ]
+        },
+        "author_id": "1854121961145749515",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121678731781554244",
+        "created_at": "2026-11-14T18:56:43.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T19:56:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121678731781554244"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pu71fdakYH",
+              "end": 69,
+              "expanded_url": "https://x.com/XXXStarks1017/status/2121678731781554244/photo/1",
+              "media_key": "3_2121678634058481664",
+              "start": 46,
+              "url": "https://t.co/pu71fdakYH"
+            },
+            {
+              "display_url": "pic.x.com/pu71fdakYH",
+              "end": 69,
+              "expanded_url": "https://x.com/XXXStarks1017/status/2121678731781554244/photo/2",
+              "media_key": "3_2121678671811391488",
+              "start": 46,
+              "url": "https://t.co/pu71fdakYH"
+            },
+            {
+              "display_url": "pic.x.com/pu71fdakYH",
+              "end": 69,
+              "expanded_url": "https://x.com/XXXStarks1017/status/2121678731781554244/photo/3",
+              "media_key": "3_2121678703713275905",
+              "start": 46,
+              "url": "https://t.co/pu71fdakYH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121678731781554244",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2121678634058481664"
+          },
+          {
+            "media_key": "3_2121678671811391488"
+          },
+          {
+            "media_key": "3_2121678703713275905"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2439,
+          "impression_count": 605938,
+          "like_count": 65623,
+          "quote_count": 213,
+          "reply_count": 72,
+          "retweet_count": 15797
+        },
+        "reply_settings": "everyone",
+        "text": "\"Money doesn't buy happiness\"\n\nMe with money: https://t.co/pu71fdakYH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2121978141032006111",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1753,
+          "following_count": 1055,
+          "like_count": 7646,
+          "listed_count": 1,
+          "media_count": 172,
+          "tweet_count": 3204
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-06T11:22:01.000Z",
+        "description": "peace and love",
+        "id": "1854121961145749515",
+        "is_identity_verified": false,
+        "location": "with God ",
+        "most_recent_tweet_id": "2121928672831480154",
+        "name": "Stark 👀",
+        "pinned_tweet_id": "2121678731781554244",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1854121961145749515/1768598978",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121210651104235520/zt0d-aii_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3118,
+          "following_count": 2401,
+          "like_count": 47474,
+          "listed_count": 1,
+          "media_count": 2878,
+          "tweet_count": 8564
+        },
+        "url": "",
+        "username": "XXXStarks1017",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

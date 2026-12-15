@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2129529302140219647",
+    "created_at": "2026-12-06T16:32:01.000Z",
+    "display_text_range": [
+      7,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T17:32:01.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129614849357591021"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "1422847407939674119",
+          "start": 0,
+          "username": "C7Hj4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129614849357591021",
+    "in_reply_to_user_id": "1422847407939674119",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129529302140219647",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@C7Hj4 向你发起蹭饭申请"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2129529288546492416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY2bmu6aoAAG9r8.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2129529288596791296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY2bmvGaIAAYGP0.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2129529302140219647",
+        "created_at": "2026-12-06T16:32:01.000Z",
+        "display_text_range": [
+          7,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T17:32:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129614849357591021"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "1422847407939674119",
+              "start": 0,
+              "username": "C7Hj4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129614849357591021",
+        "in_reply_to_user_id": "1422847407939674119",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129529302140219647",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@C7Hj4 向你发起蹭饭申请"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129529288546492416",
+            "3_2129529288596791296"
+          ]
+        },
+        "author_id": "1422847407939674119",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2129529302140219647",
+        "created_at": "2026-12-06T10:52:05.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T11:52:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129529302140219647"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AtpnbffMjA",
+              "end": 39,
+              "expanded_url": "https://x.com/C7Hj4/status/2129529302140219647/photo/1",
+              "media_key": "3_2129529288546492416",
+              "start": 16,
+              "url": "https://t.co/AtpnbffMjA"
+            },
+            {
+              "display_url": "pic.x.com/AtpnbffMjA",
+              "end": 39,
+              "expanded_url": "https://x.com/C7Hj4/status/2129529302140219647/photo/2",
+              "media_key": "3_2129529288596791296",
+              "start": 16,
+              "url": "https://t.co/AtpnbffMjA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129529302140219647",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2129529288546492416"
+          },
+          {
+            "media_key": "3_2129529288596791296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 486,
+          "like_count": 21,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "晚上做饭，扬州炒饭，肉沫缸豆角 https://t.co/AtpnbffMjA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 不聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 56,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 81,
+                "start": 72,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 97,
+                "start": 87,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2129614849357591021",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1765,
+          "following_count": 1065,
+          "like_count": 8490,
+          "listed_count": 1,
+          "media_count": 193,
+          "tweet_count": 3543
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-04T09:10:41.000Z",
+        "description": "05 INFP男生 有点社恐 🇦🇺读书ing\n金融｜AI赋能出海｜海外自媒体运营\n日常分享｜情感交流｜二次元\n喷子拉黑处理哈",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%B8%85%E6%9…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E6%B8%85%E6%98%BC",
+                "start": 0,
+                "url": "https://t.co/gSTckK9bBG"
+              }
+            ]
+          }
+        },
+        "id": "1422847407939674119",
+        "is_identity_verified": false,
+        "location": "Sydney, New South Wales",
+        "most_recent_tweet_id": "2129602487607030224",
+        "name": "清昼",
+        "pinned_tweet_id": "2102168224800604171",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1422847407939674119/1790081275",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113118844286050304/RrXnVuW3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2484,
+          "following_count": 3407,
+          "like_count": 5144,
+          "listed_count": 3,
+          "media_count": 585,
+          "tweet_count": 3206
+        },
+        "url": "https://t.co/gSTckK9bBG",
+        "username": "C7Hj4",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

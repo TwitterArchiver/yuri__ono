@@ -1,0 +1,415 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2128925332652933546",
+    "created_at": "2026-12-05T09:02:16.000Z",
+    "display_text_range": [
+      7,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T10:02:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129139279054213435"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2080315719808643072",
+          "start": 0,
+          "username": "3xbtj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129139279054213435",
+    "in_reply_to_user_id": "2080315719808643072",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128925332652933546",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@3xbtj 我的妈呀。"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 465035,
+        "height": 1280,
+        "media_key": "13_2128924851675209728",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128924851675209728/img/br1w2RCyuprpHVTU.jpg",
+        "public_metrics": {
+          "view_count": 1236
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128924851675209728/vid/avc1/320x694/XyjZ2Hn2qML9E15e.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128924851675209728/vid/avc1/480x1040/z9noGfRS3D5zQTzf.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128924851675209728/vid/avc1/590x1280/2jNcRTErxX4YR3BF.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128924851675209728/pl/nLPHFauN0qjm6-Q7.m3u8?v=dfc"
+          }
+        ],
+        "width": 590
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2128925332652933546",
+        "created_at": "2026-12-05T09:02:16.000Z",
+        "display_text_range": [
+          7,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T10:02:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129139279054213435"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2080315719808643072",
+              "start": 0,
+              "username": "3xbtj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129139279054213435",
+        "in_reply_to_user_id": "2080315719808643072",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128925332652933546",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@3xbtj 我的妈呀。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128924851675209728"
+          ]
+        },
+        "author_id": "2080315719808643072",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile gaming",
+              "id": "847527946864607232",
+              "name": "Mobile gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1105532158465040384",
+              "name": "Identity V"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1105532158465040384",
+              "name": "Identity V"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898017464549376",
+              "name": "Multiplayer games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899016900083712",
+              "name": "Horror games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491899125926821900",
+              "name": "Survival games"
+            }
+          }
+        ],
+        "conversation_id": "2128925332652933546",
+        "created_at": "2026-12-04T18:52:07.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T19:52:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128925332652933546"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 28,
+              "start": 23,
+              "tag": "第五人格"
+            },
+            {
+              "end": 31,
+              "start": 29,
+              "tag": "年"
+            },
+            {
+              "end": 34,
+              "start": 32,
+              "tag": "渝"
+            },
+            {
+              "end": 38,
+              "start": 35,
+              "tag": "冷血"
+            },
+            {
+              "end": 44,
+              "start": 39,
+              "tag": "起床了小"
+            },
+            {
+              "end": 48,
+              "start": 45,
+              "tag": "梅梅"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/y4kuifQNgg",
+              "end": 72,
+              "expanded_url": "https://x.com/3xbtj/status/2128925332652933546/video/1",
+              "media_key": "13_2128924851675209728",
+              "start": 49,
+              "url": "https://t.co/y4kuifQNgg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128925332652933546",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2128924851675209728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 3889,
+          "like_count": 30,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "渝姐厄难毒体养成ing 建议可以和磁铁要点药 #第五人格 #年 #渝 #冷血 #起床了小🐟#梅梅 https://t.co/y4kuifQNgg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 不聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 56,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 81,
+                "start": 72,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 97,
+                "start": 87,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2129139279054213435",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1762,
+          "following_count": 1064,
+          "like_count": 8316,
+          "listed_count": 1,
+          "media_count": 189,
+          "tweet_count": 3483
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-23T15:35:46.000Z",
+        "description": "",
+        "id": "2080315719808643072",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128939804603941263",
+        "name": "天祥院旭旭",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128539446685605888/6633Jl-m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 46,
+          "following_count": 27,
+          "like_count": 197,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 6
+        },
+        "url": "",
+        "username": "3xbtj",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

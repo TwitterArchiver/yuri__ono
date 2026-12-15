@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2120941446413025280"
+      ],
+      "media_source_tweet_id": [
+        "2120941481276162530"
+      ]
+    },
+    "author_id": "1967234748704862208",
+    "conversation_id": "2121453866080493838",
+    "created_at": "2026-11-14T04:03:11.000Z",
+    "display_text_range": [
+      0,
+      86
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T05:03:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121453866080493838"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2114188359773941760",
+          "start": 3,
+          "username": "res_1i"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1iCyf1h84W",
+          "end": 86,
+          "expanded_url": "https://x.com/res_1i/status/2120941481276162530/video/1",
+          "media_key": "13_2120941446413025280",
+          "start": 63,
+          "url": "https://t.co/1iCyf1h84W"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121453866080493838",
+    "lang": "ar",
+    "media_metadata": [
+      {
+        "media_key": "13_2120941446413025280"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 11722
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120941481276162530",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @res_1i: لما يجيبو لك الشي البسيط الي كنت تبغاه بس بعد مذله https://t.co/1iCyf1h84W"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 7894,
+        "height": 720,
+        "media_key": "13_2120941446413025280",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120941446413025280/img/LE21GDrkKWrp_xYM.jpg",
+        "public_metrics": {
+          "view_count": 534209
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120941446413025280/vid/avc1/480x270/4V9WhpWNxVotSsBZ.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120941446413025280/vid/avc1/640x360/J4OHBkHzzRnQD6Pf.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120941446413025280/vid/avc1/1280x720/bGhWe18rmqHcFd1F.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120941446413025280/pl/GsoY1w3F9Yf3RUAO.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120941446413025280"
+          ],
+          "media_source_tweet_id": [
+            "2120941481276162530"
+          ]
+        },
+        "author_id": "1967234748704862208",
+        "conversation_id": "2121453866080493838",
+        "created_at": "2026-11-14T04:03:11.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T05:03:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121453866080493838"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2114188359773941760",
+              "start": 3,
+              "username": "res_1i"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1iCyf1h84W",
+              "end": 86,
+              "expanded_url": "https://x.com/res_1i/status/2120941481276162530/video/1",
+              "media_key": "13_2120941446413025280",
+              "start": 63,
+              "url": "https://t.co/1iCyf1h84W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121453866080493838",
+        "lang": "ar",
+        "media_metadata": [
+          {
+            "media_key": "13_2120941446413025280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11722
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120941481276162530",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @res_1i: لما يجيبو لك الشي البسيط الي كنت تبغاه بس بعد مذله https://t.co/1iCyf1h84W"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120941446413025280"
+          ]
+        },
+        "author_id": "2114188359773941760",
+        "conversation_id": "2120941481276162530",
+        "created_at": "2026-11-12T18:07:08.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T19:07:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120941481276162530"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1iCyf1h84W",
+              "end": 74,
+              "expanded_url": "https://x.com/res_1i/status/2120941481276162530/video/1",
+              "media_key": "13_2120941446413025280",
+              "start": 51,
+              "url": "https://t.co/1iCyf1h84W"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120941481276162530",
+        "lang": "ar",
+        "media_metadata": [
+          {
+            "media_key": "13_2120941446413025280"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4737,
+          "impression_count": 956088,
+          "like_count": 80027,
+          "quote_count": 320,
+          "reply_count": 77,
+          "retweet_count": 11722
+        },
+        "reply_settings": "everyone",
+        "text": "لما يجيبو لك الشي البسيط الي كنت تبغاه بس بعد مذله https://t.co/1iCyf1h84W"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2121453866080493838",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1751,
+          "following_count": 1055,
+          "like_count": 7424,
+          "listed_count": 1,
+          "media_count": 172,
+          "tweet_count": 3170
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-25T02:54:46.000Z",
+        "description": "كل ما هو صادق ، يستمر\nWhatever is true, continues",
+        "id": "2114188359773941760",
+        "is_identity_verified": false,
+        "location": "دامك دخلت طق فولو ✨",
+        "most_recent_tweet_id": "2121441718419836956",
+        "name": "M",
+        "pinned_tweet_id": "2120955542168621271",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115272523202076672/M_R1o7lu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 136,
+          "following_count": 1,
+          "like_count": 493,
+          "listed_count": 1,
+          "media_count": 16,
+          "tweet_count": 257
+        },
+        "url": "",
+        "username": "res_1i",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2111129881040101847",
+    "created_at": "2026-10-17T14:53:10.000Z",
+    "display_text_range": [
+      15,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T15:53:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111470580314894643"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "199080558",
+          "start": 0,
+          "username": "flounbohannah"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111470580314894643",
+    "in_reply_to_user_id": "199080558",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111460180806517114",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@flounbohannah 好诶我也喜欢有嚼劲的。我必须尝尝！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2111129881040101847",
+        "created_at": "2026-10-17T14:53:10.000Z",
+        "display_text_range": [
+          15,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T15:53:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111470580314894643"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "199080558",
+              "start": 0,
+              "username": "flounbohannah"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111470580314894643",
+        "in_reply_to_user_id": "199080558",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111460180806517114",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@flounbohannah 好诶我也喜欢有嚼劲的。我必须尝尝！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "199080558",
+        "conversation_id": "2111129881040101847",
+        "created_at": "2026-10-17T14:11:50.000Z",
+        "display_text_range": [
+          11,
+          76
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T15:11:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111460180806517114"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1967234748704862208",
+              "start": 0,
+              "username": "yuri__ono"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111460180806517114",
+        "in_reply_to_user_id": "1967234748704862208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111129881040101847",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuri__ono 好吃欸，瑞辛的贝果不是松软口感的那种，反而更有嚼劲一点，这个我就很喜欢。个人喜欢清淡一点不那么甜那么腻的口味，所以一般会点芝士的。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2111470580314894643",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1661,
+          "following_count": 1010,
+          "like_count": 6578,
+          "listed_count": 1,
+          "media_count": 150,
+          "tweet_count": 2923
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-10-06T00:11:55.000Z",
+        "description": "",
+        "id": "199080558",
+        "is_identity_verified": false,
+        "location": "London",
+        "most_recent_tweet_id": "2111460180806517114",
+        "name": "草莓硬糖",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/199080558/1721586941",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2005675994888409088/ur02O9Zo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25,
+          "following_count": 551,
+          "like_count": 287,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 35
+        },
+        "url": "",
+        "username": "flounbohannah",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

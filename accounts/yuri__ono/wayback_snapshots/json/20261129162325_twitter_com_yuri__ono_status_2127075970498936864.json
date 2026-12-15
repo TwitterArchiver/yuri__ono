@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2126923119625715745",
+    "created_at": "2026-11-29T16:23:25.000Z",
+    "display_text_range": [
+      17,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T17:23:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127075970498936864"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2048050339824455681",
+          "start": 0,
+          "username": "hateubutloveu77"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127075970498936864",
+    "in_reply_to_user_id": "2048050339824455681",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127049307685847306",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@hateubutloveu77 我并不知道这人是咋了…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2126923119625715745",
+        "created_at": "2026-11-29T16:23:25.000Z",
+        "display_text_range": [
+          17,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T17:23:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127075970498936864"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2048050339824455681",
+              "start": 0,
+              "username": "hateubutloveu77"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127075970498936864",
+        "in_reply_to_user_id": "2048050339824455681",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127049307685847306",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@hateubutloveu77 我并不知道这人是咋了…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2048050339824455681",
+        "conversation_id": "2126923119625715745",
+        "created_at": "2026-11-29T14:37:28.000Z",
+        "display_text_range": [
+          11,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T15:37:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127049307685847306"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1967234748704862208",
+              "start": 0,
+              "username": "yuri__ono"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127049307685847306",
+        "in_reply_to_user_id": "1967234748704862208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126923119625715745",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuri__ono 我不行了这个人是咋了自己给自己安了个中高认知人群人设"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2127075970498936864",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1760,
+          "following_count": 1062,
+          "like_count": 8090,
+          "listed_count": 1,
+          "media_count": 183,
+          "tweet_count": 3398
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-25T14:44:34.000Z",
+        "description": "低浮上/此账号运营者是個小猫，四只脚打字快不过脑子，不熟过🚪52回复信息呀/♡💊🩸",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/miaomiao80756",
+                "end": 23,
+                "expanded_url": "https://ngl.link/miaomiao80756",
+                "start": 0,
+                "url": "https://t.co/MftmCkFzz8"
+              }
+            ]
+          }
+        },
+        "id": "2048050339824455681",
+        "is_identity_verified": false,
+        "location": "地狱",
+        "most_recent_tweet_id": "2127055339829051415",
+        "name": "如今一個人聽歌還是會覺得失落",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2048050339824455681/1794667388",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121616089612505088/asg3CkPB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 102,
+          "following_count": 229,
+          "like_count": 1016,
+          "listed_count": 0,
+          "media_count": 148,
+          "tweet_count": 1020
+        },
+        "url": "https://t.co/MftmCkFzz8",
+        "username": "hateubutloveu77",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

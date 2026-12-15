@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2121094784693702833",
+    "created_at": "2026-11-13T16:59:29.000Z",
+    "display_text_range": [
+      24,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T17:59:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121286844218474626"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1972536964986642432",
+          "start": 0,
+          "username": "ykissyou"
+        },
+        {
+          "end": 23,
+          "id": "1573169818345172992",
+          "start": 10,
+          "username": "gaga20220923"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121286844218474626",
+    "in_reply_to_user_id": "1972536964986642432",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121114203042009558",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ykissyou @gaga20220923 别这么说"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2121094784693702833",
+        "created_at": "2026-11-13T16:59:29.000Z",
+        "display_text_range": [
+          24,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T17:59:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121286844218474626"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1972536964986642432",
+              "start": 0,
+              "username": "ykissyou"
+            },
+            {
+              "end": 23,
+              "id": "1573169818345172992",
+              "start": 10,
+              "username": "gaga20220923"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121286844218474626",
+        "in_reply_to_user_id": "1972536964986642432",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121114203042009558",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ykissyou @gaga20220923 别这么说"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1972536964986642432",
+        "conversation_id": "2121094784693702833",
+        "created_at": "2026-11-13T05:33:29.000Z",
+        "display_text_range": [
+          14,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T06:33:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121114203042009558"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1573169818345172992",
+              "start": 0,
+              "username": "gaga20220923"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121114203042009558",
+        "in_reply_to_user_id": "1573169818345172992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4524,
+          "like_count": 60,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121094784693702833",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gaga20220923 原来看不懂的文案都是发给别人看的了…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2121286844218474626",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1752,
+          "following_count": 1056,
+          "like_count": 7341,
+          "listed_count": 1,
+          "media_count": 171,
+          "tweet_count": 3157
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-29T05:40:45.000Z",
+        "description": "关你啥事\n🚪52",
+        "id": "1972536964986642432",
+        "is_identity_verified": false,
+        "location": "0.1km",
+        "most_recent_tweet_id": "2121272019006431391",
+        "name": "u一点",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1972536964986642432/1793922721",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118491075304108033/3b4VK4rI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 828,
+          "following_count": 7,
+          "like_count": 1442,
+          "listed_count": 0,
+          "media_count": 40,
+          "tweet_count": 558
+        },
+        "url": "",
+        "username": "ykissyou",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-23T04:38:15.000Z",
+        "description": "无敌跑刀大王（威龙极速流）+无敌夺舍大王（红狼g18流）+无敌AK大王（粑粑无名流）+无敌猛攻大王（露娜aw流）+无敌道具大王（总裁老黑流）",
+        "id": "1573169818345172992",
+        "is_identity_verified": false,
+        "location": "厕所",
+        "most_recent_tweet_id": "2121271791847112751",
+        "name": "牛逼的人名字都要取13个字（无敌火影大王）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1573169818345172992/1791319139",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107571340664594432/IZXDDnbx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2280,
+          "following_count": 486,
+          "like_count": 105352,
+          "listed_count": 10,
+          "media_count": 241,
+          "tweet_count": 10269
+        },
+        "url": "",
+        "username": "gaga20220923",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

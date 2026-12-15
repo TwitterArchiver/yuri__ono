@@ -1,0 +1,233 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2118752361799881082",
+    "created_at": "2026-11-06T17:08:22.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T18:08:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118752361799881082"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1862884625833660416",
+          "start": 3,
+          "username": "kuololxhssc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118752361799881082",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 60
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118336883554238576",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @kuololxhssc: 哥哥你报备啊撸管报备啊起床报备啊上厕所报备啊洗澡报备啊早睡晚睡报备啊吃早饭报备啊吃午饭报备啊吃晚饭报备啊出去玩报备啊去哪玩报备啊和谁去报备啊男的女的和谁去报备啊几个人去报备啊打游戏报备啊和谁聊天报备啊刷视频报备啊自己一个人干嘛呢报备啊旁边都是谁…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2118752361799881082",
+        "created_at": "2026-11-06T17:08:22.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T18:08:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118752361799881082"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1862884625833660416",
+              "start": 3,
+              "username": "kuololxhssc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118752361799881082",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 60
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118336883554238576",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @kuololxhssc: 哥哥你报备啊撸管报备啊起床报备啊上厕所报备啊洗澡报备啊早睡晚睡报备啊吃早饭报备啊吃午饭报备啊吃晚饭报备啊出去玩报备啊去哪玩报备啊和谁去报备啊男的女的和谁去报备啊几个人去报备啊打游戏报备啊和谁聊天报备啊刷视频报备啊自己一个人干嘛呢报备啊旁边都是谁…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1862884625833660416",
+        "conversation_id": "2118336883554238576",
+        "created_at": "2026-11-05T13:37:24.000Z",
+        "display_text_range": [
+          0,
+          130
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T14:37:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118336883554238576"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118336883554238576",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 25,
+          "impression_count": 14641,
+          "like_count": 501,
+          "quote_count": 10,
+          "reply_count": 13,
+          "retweet_count": 60
+        },
+        "reply_settings": "everyone",
+        "text": "哥哥你报备啊撸管报备啊起床报备啊上厕所报备啊洗澡报备啊早睡晚睡报备啊吃早饭报备啊吃午饭报备啊吃晚饭报备啊出去玩报备啊去哪玩报备啊和谁去报备啊男的女的和谁去报备啊几个人去报备啊打游戏报备啊和谁聊天报备啊刷视频报备啊自己一个人干嘛呢报备啊旁边都是谁啊我认识吗报备啊"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2118752361799881082",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1758,
+          "following_count": 1057,
+          "like_count": 7140,
+          "listed_count": 1,
+          "media_count": 169,
+          "tweet_count": 3108
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-30T15:41:30.000Z",
+        "description": "可以叫我小薄荷or小半ovo\n有🚪｜不约不卖不线下不kp\n匿名问答https://t.co/ztt3bqgR8B",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jingzhe2",
+                "end": 56,
+                "expanded_url": "https://ngl.link/jingzhe2",
+                "start": 33,
+                "url": "https://t.co/ztt3bqgR8B"
+              }
+            ]
+          }
+        },
+        "id": "1862884625833660416",
+        "is_identity_verified": false,
+        "location": "我喜欢你˃ ᵕ ˂",
+        "most_recent_tweet_id": "2118664725080985654",
+        "name": "明天见",
+        "pinned_tweet_id": "2105877176516215045",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1862884625833660416/1785932540",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117960098123542529/PzALVWVE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3703,
+          "following_count": 47,
+          "like_count": 737,
+          "listed_count": 5,
+          "media_count": 47,
+          "tweet_count": 427
+        },
+        "url": "",
+        "username": "kuololxhssc",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

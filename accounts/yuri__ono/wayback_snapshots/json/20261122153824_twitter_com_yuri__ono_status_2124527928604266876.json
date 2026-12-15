@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2124527928604266876",
+    "created_at": "2026-11-22T15:38:24.000Z",
+    "display_text_range": [
+      0,
+      37
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T16:38:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124527928604266876"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2111299148704366592",
+          "start": 3,
+          "username": "ArabellaRuxy0s"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124527928604266876",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 528
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124292866252107953",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ArabellaRuxy0s: 我操，我的钱包竟然是白虎，毛都没有"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2124527928604266876",
+        "created_at": "2026-11-22T15:38:24.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T16:38:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124527928604266876"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2111299148704366592",
+              "start": 3,
+              "username": "ArabellaRuxy0s"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124527928604266876",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 528
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124292866252107953",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ArabellaRuxy0s: 我操，我的钱包竟然是白虎，毛都没有"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2111299148704366592",
+        "conversation_id": "2124292866252107953",
+        "created_at": "2026-11-22T00:04:21.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T01:04:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124292866252107953"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124292866252107953",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 136,
+          "impression_count": 117803,
+          "like_count": 5602,
+          "quote_count": 43,
+          "reply_count": 104,
+          "retweet_count": 528
+        },
+        "reply_settings": "everyone",
+        "text": "我操，我的钱包竟然是白虎，毛都没有"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2124527928604266876",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1750,
+          "following_count": 1057,
+          "like_count": 7894,
+          "listed_count": 1,
+          "media_count": 177,
+          "tweet_count": 3299
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-17T03:34:46.000Z",
+        "description": "社交孤儿 不约 不聊骚 不卡泡 不拍照",
+        "id": "2111299148704366592",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124477568409878594",
+        "name": "布洛芬",
+        "pinned_tweet_id": "2111462418761326928",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2111299148704366592/1792724899",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111299975623913472/smHlVODI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 397,
+          "following_count": 237,
+          "like_count": 3028,
+          "listed_count": 0,
+          "media_count": 15,
+          "tweet_count": 1045
+        },
+        "url": "",
+        "username": "ArabellaRuxy0s",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

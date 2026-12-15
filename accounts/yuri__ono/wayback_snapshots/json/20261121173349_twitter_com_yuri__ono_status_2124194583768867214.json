@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2124194583768867214",
+    "created_at": "2026-11-21T17:33:49.000Z",
+    "display_text_range": [
+      0,
+      87
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T18:33:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124194583768867214"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2045712305426444288",
+          "start": 3,
+          "username": "LinRan14810"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124194583768867214",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 16
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123973728833098068",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @LinRan14810: 你不是一定要坚强，一定要顶天立地的啊，你在我这里可以当一个小孩，闹脾气，或者是流泪，怎么样都可以啊，只要你在做你自己就好呀，反正我都会哄你。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2124194583768867214",
+        "created_at": "2026-11-21T17:33:49.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T18:33:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124194583768867214"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2045712305426444288",
+              "start": 3,
+              "username": "LinRan14810"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124194583768867214",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123973728833098068",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @LinRan14810: 你不是一定要坚强，一定要顶天立地的啊，你在我这里可以当一个小孩，闹脾气，或者是流泪，怎么样都可以啊，只要你在做你自己就好呀，反正我都会哄你。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2045712305426444288",
+        "conversation_id": "2123973728833098068",
+        "created_at": "2026-11-21T02:56:13.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T03:56:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123973728833098068"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123973728833098068",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 5924,
+          "like_count": 174,
+          "quote_count": 2,
+          "reply_count": 8,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "你不是一定要坚强，一定要顶天立地的啊，你在我这里可以当一个小孩，闹脾气，或者是流泪，怎么样都可以啊，只要你在做你自己就好呀，反正我都会哄你。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2124194583768867214",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1745,
+          "following_count": 1053,
+          "like_count": 7820,
+          "listed_count": 1,
+          "media_count": 174,
+          "tweet_count": 3259
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-19T03:53:31.000Z",
+        "description": "只爱发碎碎念，我是女孩子\n可以叫我猪猪  也可以和我聊天\n谢谢你们发现我  你们都可爱(◍꒪꒳꒪◍)՞\n匿名提问https://t.co/ICkvUUHlc7",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/linran14810/bit",
+                "end": 79,
+                "expanded_url": "https://ngl.link/linran14810/bit",
+                "start": 56,
+                "url": "https://t.co/ICkvUUHlc7"
+              }
+            ]
+          }
+        },
+        "id": "2045712305426444288",
+        "is_identity_verified": false,
+        "location": "挪威",
+        "most_recent_tweet_id": "2124159197050745149",
+        "name": "我只是一只猪",
+        "pinned_tweet_id": "2109138719923949887",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2045712305426444288/1791680391",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109086545445560321/Zrlnz_BN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2039,
+          "following_count": 72,
+          "like_count": 975,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 353
+        },
+        "url": "",
+        "username": "LinRan14810",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

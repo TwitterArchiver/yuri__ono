@@ -1,0 +1,358 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118586510421475328"
+      ],
+      "media_source_tweet_id": [
+        "2118586517065224655"
+      ]
+    },
+    "author_id": "1967234748704862208",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2118751991702942183",
+    "created_at": "2026-11-06T17:06:53.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T18:06:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118751991702942183"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1724042861338066945",
+          "start": 3,
+          "username": "K1ittoOvk"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/UuUXSOrDGj",
+          "end": 47,
+          "expanded_url": "https://x.com/K1ittoOvk/status/2118586517065224655/photo/1",
+          "media_key": "3_2118586510421475328",
+          "start": 24,
+          "url": "https://t.co/UuUXSOrDGj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118751991702942183",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118586510421475328"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 32
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118586517065224655",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @K1ittoOvk: 对此次中推事件： https://t.co/UuUXSOrDGj"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 770,
+        "media_key": "3_2118586510421475328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWa7NNubQAAqnQy.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118586510421475328"
+          ],
+          "media_source_tweet_id": [
+            "2118586517065224655"
+          ]
+        },
+        "author_id": "1967234748704862208",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118751991702942183",
+        "created_at": "2026-11-06T17:06:53.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T18:06:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118751991702942183"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1724042861338066945",
+              "start": 3,
+              "username": "K1ittoOvk"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/UuUXSOrDGj",
+              "end": 47,
+              "expanded_url": "https://x.com/K1ittoOvk/status/2118586517065224655/photo/1",
+              "media_key": "3_2118586510421475328",
+              "start": 24,
+              "url": "https://t.co/UuUXSOrDGj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118751991702942183",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118586510421475328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 32
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118586517065224655",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @K1ittoOvk: 对此次中推事件： https://t.co/UuUXSOrDGj"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118586510421475328"
+          ]
+        },
+        "author_id": "1724042861338066945",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118586517065224655",
+        "created_at": "2026-11-06T06:09:21.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T07:09:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118586517065224655"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UuUXSOrDGj",
+              "end": 32,
+              "expanded_url": "https://x.com/K1ittoOvk/status/2118586517065224655/photo/1",
+              "media_key": "3_2118586510421475328",
+              "start": 9,
+              "url": "https://t.co/UuUXSOrDGj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118586517065224655",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118586510421475328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 12955,
+          "like_count": 465,
+          "quote_count": 5,
+          "reply_count": 27,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "对此次中推事件： https://t.co/UuUXSOrDGj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2118751991702942183",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1758,
+          "following_count": 1057,
+          "like_count": 7133,
+          "listed_count": 1,
+          "media_count": 169,
+          "tweet_count": 3107
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-11-13T12:34:18.000Z",
+        "description": "可以和我诉说烦恼 我喜欢有礼貌的宝宝🚪52 （没有福利纯圈纯绿色）\n小号：@Mietteyannana",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 37,
+                "username": "Mietteyannana"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/k1ittoovk/clo",
+                "end": 23,
+                "expanded_url": "https://ngl.link/k1ittoovk/clo",
+                "start": 0,
+                "url": "https://t.co/lOGXV3njBR"
+              }
+            ]
+          }
+        },
+        "id": "1724042861338066945",
+        "is_identity_verified": false,
+        "location": "地狱",
+        "most_recent_tweet_id": "2118706725897519341",
+        "name": "Leora",
+        "pinned_tweet_id": "2114179398857552348",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1724042861338066945/1765542607",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118587833359400960/tB6QXnc5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 398,
+          "following_count": 88,
+          "like_count": 4452,
+          "listed_count": 0,
+          "media_count": 85,
+          "tweet_count": 1654
+        },
+        "url": "https://t.co/lOGXV3njBR",
+        "username": "K1ittoOvk",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

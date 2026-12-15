@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2131554867982528910",
+    "created_at": "2026-12-12T06:35:09.000Z",
+    "display_text_range": [
+      10,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-12T07:35:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131638970530586775"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1932792954483322881",
+          "start": 0,
+          "username": "pain0377"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131638970530586775",
+    "in_reply_to_user_id": "1932792954483322881",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131588366340943892",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@pain0377 我刚喝了消炎药呀(´･ω･`)还要上学不是很有时间。在学校艰难养伤口中（"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2131554867982528910",
+        "created_at": "2026-12-12T06:35:09.000Z",
+        "display_text_range": [
+          10,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T07:35:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131638970530586775"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1932792954483322881",
+              "start": 0,
+              "username": "pain0377"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131638970530586775",
+        "in_reply_to_user_id": "1932792954483322881",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131588366340943892",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@pain0377 我刚喝了消炎药呀(´･ω･`)还要上学不是很有时间。在学校艰难养伤口中（"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1932792954483322881",
+        "conversation_id": "2131554867982528910",
+        "created_at": "2026-12-12T03:14:04.000Z",
+        "display_text_range": [
+          11,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T04:14:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131588366340943892"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1967234748704862208",
+              "start": 0,
+              "username": "yuri__ono"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131588366340943892",
+        "in_reply_to_user_id": "1967234748704862208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 16,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131554867982528910",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuri__ono 如果可以，你拔完牙可以去打几天那个消炎针"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 不聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 56,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 81,
+                "start": 72,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2131638970530586775",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1761,
+          "following_count": 1063,
+          "like_count": 8714,
+          "listed_count": 1,
+          "media_count": 194,
+          "tweet_count": 3601
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-11T13:32:20.000Z",
+        "description": "你如果特别恨我这个人 告诉你个很简单的方式就是你首先举起你的手机，接着狠狠把手机砸向地板，最后我就死了。而我呢，只是一头路人。一座陌生人。一片用户。一只老百姓。一粒普通人。你把手机关掉，我就死了。放下屠刀，好吗？佛在入你。",
+        "id": "1932792954483322881",
+        "is_identity_verified": false,
+        "location": "天堂",
+        "most_recent_tweet_id": "2131635541410234537",
+        "name": "牙痒痒",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1932792954483322881/1786046236",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2131272199374020608/UG4MB1u8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 42,
+          "following_count": 14,
+          "like_count": 1288,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 1081
+        },
+        "url": "",
+        "username": "pain0377",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2121452238384373778",
+    "created_at": "2026-11-14T03:56:42.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T04:56:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121452238384373778"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1475527490680410116",
+          "start": 3,
+          "username": "vinne777"
+        },
+        {
+          "end": 25,
+          "id": "2098740959316148224",
+          "start": 14,
+          "username": "bushikaite"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121452238384373778",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 83
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121088951515750854",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @vinne777: @bushikaite 我最大的梦想就是娶一个脾气软烂一点 身材紧致一点 屁股大一点 胸肌大一点 肩宽一点的成熟男人，最好还是个笨的，乖的，自卑的，敏感的，占有欲强的，单纯的，闷骚的，粘人的，180以上的，焦虑型依恋的，声音好听的老实男人安稳过一辈子。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2121452238384373778",
+        "created_at": "2026-11-14T03:56:42.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T04:56:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121452238384373778"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1475527490680410116",
+              "start": 3,
+              "username": "vinne777"
+            },
+            {
+              "end": 25,
+              "id": "2098740959316148224",
+              "start": 14,
+              "username": "bushikaite"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121452238384373778",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 83
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121088951515750854",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @vinne777: @bushikaite 我最大的梦想就是娶一个脾气软烂一点 身材紧致一点 屁股大一点 胸肌大一点 肩宽一点的成熟男人，最好还是个笨的，乖的，自卑的，敏感的，占有欲强的，单纯的，闷骚的，粘人的，180以上的，焦虑型依恋的，声音好听的老实男人安稳过一辈子。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1475527490680410116",
+        "conversation_id": "2120903620711624924",
+        "created_at": "2026-11-13T03:53:08.000Z",
+        "display_text_range": [
+          12,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T04:53:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121088951515750854"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2098740959316148224",
+              "start": 0,
+              "username": "bushikaite"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121088951515750854",
+        "in_reply_to_user_id": "2098740959316148224",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 76,
+          "impression_count": 40865,
+          "like_count": 1773,
+          "quote_count": 17,
+          "reply_count": 17,
+          "retweet_count": 83
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120903620711624924",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@bushikaite 我最大的梦想就是娶一个脾气软烂一点 身材紧致一点 屁股大一点 胸肌大一点 肩宽一点的成熟男人，最好还是个笨的，乖的，自卑的，敏感的，占有欲强的，单纯的，闷骚的，粘人的，180以上的，焦虑型依恋的，声音好听的老实男人安稳过一辈子。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2121452238384373778",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1751,
+          "following_count": 1055,
+          "like_count": 7410,
+          "listed_count": 1,
+          "media_count": 171,
+          "tweet_count": 3167
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-27T18:02:44.000Z",
+        "description": "色 欲 匿名问答 https://t.co/5bf864FrsB\n @winniemu241201 放我的日常 痴迷腹肌 or？，泛性恋",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 34,
+                "username": "winniemu241201"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/vinne777",
+                "end": 32,
+                "expanded_url": "https://ngl.link/vinne777",
+                "start": 9,
+                "url": "https://t.co/5bf864FrsB"
+              }
+            ]
+          }
+        },
+        "id": "1475527490680410116",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2121431423206973635",
+        "name": "欢愉",
+        "pinned_tweet_id": "1945534164947931335",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1475527490680410116/1749137910",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1756552239823638528/s5VHBwMi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1579,
+          "following_count": 694,
+          "like_count": 10759,
+          "listed_count": 4,
+          "media_count": 167,
+          "tweet_count": 2150
+        },
+        "url": "",
+        "username": "vinne777",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T11:51:43.000Z",
+        "description": "养胃社畜\n家犬@bushidaoge",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 7,
+                "username": "bushidaoge"
+              }
+            ]
+          }
+        },
+        "id": "2098740959316148224",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121309763640398229",
+        "name": "🍏",
+        "pinned_tweet_id": "2102790641843622116",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098740959316148224/1789214917",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098744019329470464/rS8XvioF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2159,
+          "following_count": 65,
+          "like_count": 2752,
+          "listed_count": 6,
+          "media_count": 48,
+          "tweet_count": 2091
+        },
+        "url": "",
+        "username": "bushikaite",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2118029751390749134",
+    "created_at": "2026-11-05T15:48:19.000Z",
+    "display_text_range": [
+      14,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T16:48:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118369829451436123"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1876138610845696000",
+          "start": 0,
+          "username": "yuwilmeaning"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118369829451436123",
+    "in_reply_to_user_id": "1876138610845696000",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118029751390749134",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@yuwilmeaning 大家都要好好的。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2118029751390749134",
+        "created_at": "2026-11-05T15:48:19.000Z",
+        "display_text_range": [
+          14,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T16:48:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118369829451436123"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1876138610845696000",
+              "start": 0,
+              "username": "yuwilmeaning"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118369829451436123",
+        "in_reply_to_user_id": "1876138610845696000",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118029751390749134",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuwilmeaning 大家都要好好的。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1876138610845696000",
+        "conversation_id": "2118029751390749134",
+        "created_at": "2026-11-04T17:16:58.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T18:16:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118029751390749134"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118029751390749134",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 64,
+          "impression_count": 42586,
+          "like_count": 1340,
+          "quote_count": 15,
+          "reply_count": 62,
+          "retweet_count": 66
+        },
+        "reply_settings": "everyone",
+        "text": "我在主页刷到了好多的讣告…是自杀潮吗…我好难过，姐姐妹妹们不要死去好吗…现在换季天气变冷了诱导精神疾病发作，会不会也是一个原因…明天真的会好起来的好吗，想想以前熬过的每一个难过的瞬间，这次也会熬过去的，抱抱你们，你们都是可爱又美好的女孩子"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2118369829451436123",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1760,
+          "following_count": 1059,
+          "like_count": 7015,
+          "listed_count": 1,
+          "media_count": 169,
+          "tweet_count": 3090
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-06T05:34:21.000Z",
+        "description": "🏳️‍🌈 Feminist ♀泛🩷💛🩵 Idealist🔮 里推 @kattyiiwell qpr @NanaNana_os 提问箱https://t.co/UbCB3zaA03 欢迎和我交朋友呐",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 33,
+                "username": "kattyiiwell"
+              },
+              {
+                "end": 62,
+                "start": 50,
+                "username": "NanaNana_os"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/yuwilmeaning",
+                "end": 89,
+                "expanded_url": "https://ngl.link/yuwilmeaning",
+                "start": 66,
+                "url": "https://t.co/UbCB3zaA03"
+              }
+            ]
+          }
+        },
+        "id": "1876138610845696000",
+        "is_identity_verified": false,
+        "location": "Nowhere",
+        "most_recent_tweet_id": "2118340876225384846",
+        "name": "Anan",
+        "pinned_tweet_id": "2102133831054831773",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1876138610845696000/1793689615",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117825639650828288/FkKzWcgS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 211,
+          "following_count": 90,
+          "like_count": 2585,
+          "listed_count": 0,
+          "media_count": 68,
+          "tweet_count": 599
+        },
+        "url": "",
+        "username": "yuwilmeaning",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

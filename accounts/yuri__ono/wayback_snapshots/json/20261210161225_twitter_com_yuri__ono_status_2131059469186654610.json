@@ -1,0 +1,195 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2130690576173674593",
+    "created_at": "2026-12-10T16:12:25.000Z",
+    "display_text_range": [
+      13,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T17:12:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2131059469186654610"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2119772010234720256",
+          "start": 0,
+          "username": "chuiiiizeap"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2131059469186654610",
+    "in_reply_to_user_id": "2119772010234720256",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130690576173674593",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@chuiiiizeap 好想埋一下。"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2130690576173674593].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2130690576173674593",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2130690576173674593"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2130690576173674593",
+        "created_at": "2026-12-10T16:12:25.000Z",
+        "display_text_range": [
+          13,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T17:12:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131059469186654610"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2119772010234720256",
+              "start": 0,
+              "username": "chuiiiizeap"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131059469186654610",
+        "in_reply_to_user_id": "2119772010234720256",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130690576173674593",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@chuiiiizeap 好想埋一下。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 不聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 56,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 81,
+                "start": 72,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2131059469186654610",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1765,
+          "following_count": 1065,
+          "like_count": 8719,
+          "listed_count": 1,
+          "media_count": 193,
+          "tweet_count": 3589
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-09T12:45:55.000Z",
+        "description": "有色图！慎入🔞",
+        "id": "2119772010234720256",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119783252819075212",
+        "name": "chuiiii",
+        "pinned_tweet_id": "2120086964259147871",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119772010234720256/1794228468",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119773748421406720/LPgc3q7o_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 112,
+          "following_count": 111,
+          "like_count": 892,
+          "listed_count": 0,
+          "media_count": 62,
+          "tweet_count": 364
+        },
+        "url": "",
+        "username": "chuiiiizeap",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

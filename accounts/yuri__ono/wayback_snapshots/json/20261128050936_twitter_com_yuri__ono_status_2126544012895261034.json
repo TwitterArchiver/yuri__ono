@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2125627330324496615",
+    "created_at": "2026-11-28T05:09:36.000Z",
+    "display_text_range": [
+      13,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T06:09:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126544012895261034"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1476938482824089605",
+          "start": 0,
+          "username": "13227489wer"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126544012895261034",
+    "in_reply_to_user_id": "1476938482824089605",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125627330324496615",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@13227489wer 啊啊啊啊"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 17539,
+        "height": 1280,
+        "media_key": "13_2125627250406211590",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125627250406211590/img/jvrFSp1HCW2mxa53.jpg",
+        "public_metrics": {
+          "view_count": 122873
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125627250406211590/vid/avc1/320x568/SySe3btUMutgz35t.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125627250406211590/vid/avc1/480x852/ctvp8JQbsqE3L3IS.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125627250406211590/vid/avc1/720x1280/TAfmETfCIhHh7_Nm.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125627250406211590/pl/cM4mGthrcsWxOU-9.m3u8?v=3cb"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2125627330324496615",
+        "created_at": "2026-11-28T05:09:36.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T06:09:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126544012895261034"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1476938482824089605",
+              "start": 0,
+              "username": "13227489wer"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126544012895261034",
+        "in_reply_to_user_id": "1476938482824089605",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125627330324496615",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@13227489wer 啊啊啊啊"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125627250406211590"
+          ]
+        },
+        "author_id": "1476938482824089605",
+        "conversation_id": "2125627330324496615",
+        "created_at": "2026-11-25T16:27:02.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T17:27:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125627330324496615"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 6,
+              "start": 0,
+              "tag": "老婆龙粗口"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/QjX7QDKdF2",
+              "end": 41,
+              "expanded_url": "https://x.com/13227489wer/status/2125627330324496615/video/1",
+              "media_key": "13_2125627250406211590",
+              "start": 18,
+              "url": "https://t.co/QjX7QDKdF2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125627330324496615",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2125627250406211590"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 412,
+          "impression_count": 322265,
+          "like_count": 2712,
+          "quote_count": 99,
+          "reply_count": 360,
+          "retweet_count": 221
+        },
+        "reply_settings": "everyone",
+        "text": "#老婆龙粗口\n我不行了  笑死我了 https://t.co/QjX7QDKdF2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2126544012895261034",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1759,
+          "following_count": 1060,
+          "like_count": 8004,
+          "listed_count": 1,
+          "media_count": 181,
+          "tweet_count": 3358
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-12-31T15:29:17.000Z",
+        "description": "Just a spectator🇺🇸",
+        "id": "1476938482824089605",
+        "is_identity_verified": false,
+        "location": "United States",
+        "most_recent_tweet_id": "2125628396168429833",
+        "name": "Vencent",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1476938482824089605/1688922242",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1678087365636812801/CsTFC6VL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 113,
+          "following_count": 1191,
+          "like_count": 3146,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 302
+        },
+        "url": "",
+        "username": "13227489wer",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

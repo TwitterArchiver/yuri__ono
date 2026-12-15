@@ -1,0 +1,287 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2125609749437891003",
+    "created_at": "2026-11-26T14:56:36.000Z",
+    "display_text_range": [
+      11,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T15:56:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125966962010562806"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2105558951869952000",
+          "start": 0,
+          "username": "xow0v0wox"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125966962010562806",
+    "in_reply_to_user_id": "2105558951869952000",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125609749437891003",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xow0v0wox 神经病吧笑死我了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 730,
+        "media_key": "3_2125609663685402624",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-uuicbIAAqzKj.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2400,
+        "media_key": "3_2125609703996899328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX-uw4nbwAAv09K.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2125609749437891003",
+        "created_at": "2026-11-26T14:56:36.000Z",
+        "display_text_range": [
+          11,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T15:56:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125966962010562806"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2105558951869952000",
+              "start": 0,
+              "username": "xow0v0wox"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125966962010562806",
+        "in_reply_to_user_id": "2105558951869952000",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125609749437891003",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xow0v0wox 神经病吧笑死我了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125609663685402624",
+            "3_2125609703996899328"
+          ]
+        },
+        "author_id": "2105558951869952000",
+        "conversation_id": "2125609749437891003",
+        "created_at": "2026-11-25T15:17:10.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T16:17:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125609749437891003"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/W1qC7EIKiD",
+              "end": 30,
+              "expanded_url": "https://x.com/xow0v0wox/status/2125609749437891003/photo/1",
+              "media_key": "3_2125609663685402624",
+              "start": 7,
+              "url": "https://t.co/W1qC7EIKiD"
+            },
+            {
+              "display_url": "pic.x.com/W1qC7EIKiD",
+              "end": 30,
+              "expanded_url": "https://x.com/xow0v0wox/status/2125609749437891003/photo/2",
+              "media_key": "3_2125609703996899328",
+              "start": 7,
+              "url": "https://t.co/W1qC7EIKiD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125609749437891003",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125609663685402624"
+          },
+          {
+            "media_key": "3_2125609703996899328"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 78680,
+          "like_count": 253,
+          "quote_count": 2,
+          "reply_count": 69,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我没有招了呀 https://t.co/W1qC7EIKiD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2125966962010562806",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1759,
+          "following_count": 1060,
+          "like_count": 7956,
+          "listed_count": 1,
+          "media_count": 180,
+          "tweet_count": 3333
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-01T07:22:28.000Z",
+        "description": "第一人格：@ow0x0wo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 5,
+                "username": "ow0x0wo"
+              }
+            ]
+          }
+        },
+        "id": "2105558951869952000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125963032190923214",
+        "name": "tt",
+        "pinned_tweet_id": "2125924971675554204",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105558951869952000/1793496851",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124133832094101505/CDcdUDEh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 173,
+          "following_count": 25,
+          "like_count": 464,
+          "listed_count": 0,
+          "media_count": 16,
+          "tweet_count": 247
+        },
+        "url": "",
+        "username": "xow0v0wox",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

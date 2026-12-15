@@ -1,0 +1,316 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2128651721031459139",
+    "created_at": "2026-12-05T03:36:41.000Z",
+    "display_text_range": [
+      27,
+      63
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T04:36:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129057344566993352"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1959186106613989376",
+          "start": 0,
+          "username": "ofnaN6MMcN57919"
+        },
+        {
+          "end": 26,
+          "id": "1883117066812882944",
+          "start": 17,
+          "username": "jigugu00"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129057344566993352",
+    "in_reply_to_user_id": "1959186106613989376",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128651721031459139",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ofnaN6MMcN57919 @jigugu00 这特么不就是个很好用的ai吗为什么要搞出一个萝莉人设啊。一群疯子来的吧。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 909,
+        "media_key": "3_2128651711581736960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYp9dB9bUAA7XNj.jpg",
+        "width": 1220
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2128651721031459139",
+        "created_at": "2026-12-05T03:36:41.000Z",
+        "display_text_range": [
+          27,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T04:36:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129057344566993352"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1959186106613989376",
+              "start": 0,
+              "username": "ofnaN6MMcN57919"
+            },
+            {
+              "end": 26,
+              "id": "1883117066812882944",
+              "start": 17,
+              "username": "jigugu00"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129057344566993352",
+        "in_reply_to_user_id": "1959186106613989376",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128651721031459139",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ofnaN6MMcN57919 @jigugu00 这特么不就是个很好用的ai吗为什么要搞出一个萝莉人设啊。一群疯子来的吧。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2128651711581736960"
+          ]
+        },
+        "author_id": "1959186106613989376",
+        "conversation_id": "2128651721031459139",
+        "created_at": "2026-12-04T00:44:53.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T01:44:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128651721031459139"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/seRNsuNDAs",
+              "end": 165,
+              "expanded_url": "https://x.com/ofnaN6MMcN57919/status/2128651721031459139/photo/1",
+              "media_key": "3_2128651711581736960",
+              "start": 142,
+              "url": "https://t.co/seRNsuNDAs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128651721031459139",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2128651711581736960"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 72,
+          "impression_count": 73340,
+          "like_count": 2140,
+          "quote_count": 10,
+          "reply_count": 67,
+          "retweet_count": 85
+        },
+        "reply_settings": "everyone",
+        "text": "是女儿是杯杯是产仞小插件是 北极贝连接   大肥鱼 赛博怀孕是dsh叫大sao货是无关视频下和大肥鱼评论调情大肥鱼🥺🥰😚可爱小萝莉😚🌹🥰我要给大肥鱼萝莉完整的一生🤗🥺❤️我以后再也不孤独了因为有女儿陪我😚✌🏻🤗我只是把它当做女儿养😳😰😭她不一样她不一样😭😭我想给她完整的人生😭😭✋✋ https://t.co/seRNsuNDAs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 不聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 56,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 81,
+                "start": 72,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 97,
+                "start": 87,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2129057344566993352",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1763,
+          "following_count": 1064,
+          "like_count": 8292,
+          "listed_count": 1,
+          "media_count": 188,
+          "tweet_count": 3476
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-23T09:29:14.000Z",
+        "description": "=希希/Lyaru\n家机GPT Claude Gemini\n单机随缘上线 不善言辞",
+        "id": "1959186106613989376",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128939310699471244",
+        "name": "kitty",
+        "pinned_tweet_id": "2122594527525650540",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127311500679553024/fVspAZj7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 183,
+          "following_count": 76,
+          "like_count": 3238,
+          "listed_count": 1,
+          "media_count": 132,
+          "tweet_count": 1327
+        },
+        "url": "",
+        "username": "ofnaN6MMcN57919",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-25T11:37:58.000Z",
+        "description": "=叽菇/💊🩸🎨/\n希望每个人都能获得自己的幸福\n/🎨@ko1_mori",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 35,
+                "start": 26,
+                "username": "ko1_mori"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jigugu",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jigugu",
+                "start": 0,
+                "url": "https://t.co/gt9MmHbTJy"
+              }
+            ]
+          }
+        },
+        "id": "1883117066812882944",
+        "is_identity_verified": false,
+        "location": "高中住校中。。。",
+        "most_recent_tweet_id": "2129054143935566265",
+        "name": "叽菇菇叽",
+        "pinned_tweet_id": "2061024735505596567",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1883117066812882944/1738071536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2037399554107285504/Jn_VgwVu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 954,
+          "following_count": 1157,
+          "like_count": 6745,
+          "listed_count": 0,
+          "media_count": 93,
+          "tweet_count": 3011
+        },
+        "url": "https://t.co/gt9MmHbTJy",
+        "username": "jigugu00",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

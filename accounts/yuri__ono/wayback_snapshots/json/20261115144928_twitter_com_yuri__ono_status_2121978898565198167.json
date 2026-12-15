@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2121829546630729784",
+    "created_at": "2026-11-15T14:49:28.000Z",
+    "display_text_range": [
+      15,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T15:49:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121978898565198167"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1804721568955912192",
+          "start": 0,
+          "username": "tart_egg25188"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121978898565198167",
+    "in_reply_to_user_id": "1804721568955912192",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121829546630729784",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tart_egg25188 没有攻击性的人最牛逼"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2121829546630729784",
+        "created_at": "2026-11-15T14:49:28.000Z",
+        "display_text_range": [
+          15,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T15:49:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121978898565198167"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1804721568955912192",
+              "start": 0,
+              "username": "tart_egg25188"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121978898565198167",
+        "in_reply_to_user_id": "1804721568955912192",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121829546630729784",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tart_egg25188 没有攻击性的人最牛逼"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1804721568955912192",
+        "conversation_id": "2121829546630729784",
+        "created_at": "2026-11-15T04:56:00.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T05:56:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121829546630729784"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121829546630729784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "温柔的人是就很好品呀......像水一样能够包容别人 的所有小脾气,说话永远不会带刺,永远安安静静 坐在那里,什么也不做就很吸引人的视线呀。不小 心撞到对方了还能收到对方道歉。永远都很有礼貌 不会阴阳怪气更不会随便骂人,不会跟风不会瞎起 哄对什么事都好像淡淡的,但是又不高冷,永远不 会阴阳怪气。我们高敏感人就是最喜欢温柔系了。 我会一辈子将温柔的人当做理想型的"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 48,
+          "impression_count": 14459,
+          "like_count": 535,
+          "quote_count": 13,
+          "reply_count": 51,
+          "retweet_count": 58
+        },
+        "reply_settings": "everyone",
+        "text": "温柔的人是就很好品呀......像水一样能够包容别人 的所有小脾气,说话永远不会带刺,永远安安静静 坐在那里,什么也不做就很吸引人的视线呀。不小 心撞到对方了还能收到对方道歉。永远都很有礼貌 不会阴阳怪气更不会随便骂人,不会跟风不会瞎起 哄对什么事都好像淡淡的,但是又不高冷,永远不"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2121978898565198167",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1753,
+          "following_count": 1055,
+          "like_count": 7664,
+          "listed_count": 1,
+          "media_count": 172,
+          "tweet_count": 3205
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-23T03:42:29.000Z",
+        "description": "00后/商科硕士/雅思7.5/web3/萌妹/互联网该溜子\n投稿邮箱：eggtart00@outlook.com",
+        "id": "1804721568955912192",
+        "is_identity_verified": false,
+        "location": "我要发好多好多好多文案",
+        "most_recent_tweet_id": "2121977176052625771",
+        "name": "egg tart",
+        "pinned_tweet_id": "2116500290052780048",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1804721568955912192/1789077908",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098170890928455680/Sm19-I1e_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13933,
+          "following_count": 7025,
+          "like_count": 64915,
+          "listed_count": 18,
+          "media_count": 299,
+          "tweet_count": 31679
+        },
+        "url": "",
+        "username": "tart_egg25188",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

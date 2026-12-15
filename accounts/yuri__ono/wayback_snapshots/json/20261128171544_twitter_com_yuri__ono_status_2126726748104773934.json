@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2126726748104773934",
+    "created_at": "2026-11-28T17:15:44.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T18:15:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126726748104773934"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1820986559694520320",
+          "start": 3,
+          "username": "n_ne373"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126726748104773934",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126412980716007743",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @n_ne373: 有木有妹子和同类想和我互关呀\n\n下面内容宣传一下我的纯 绿聊天🚪\n52好友位88开放朋友圈 \n爆米越多聊天可以越来越越频繁🥺\n\n没有那么会提供情绪价值\n做这个是因为希望有好心人可以帮助一下窝\n　　　　　↓↓↓↓\n爸爸工作的工厂破产了现在在待业中\n现在大…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1769,
+        "media_key": "3_2126412967340318721",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYKJU9waoAEu8X4.jpg",
+        "width": 1179
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2126412967331975168",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYKJU9ubUAAQ1hJ.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2126726748104773934",
+        "created_at": "2026-11-28T17:15:44.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T18:15:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126726748104773934"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1820986559694520320",
+              "start": 3,
+              "username": "n_ne373"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126726748104773934",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126412980716007743",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @n_ne373: 有木有妹子和同类想和我互关呀\n\n下面内容宣传一下我的纯 绿聊天🚪\n52好友位88开放朋友圈 \n爆米越多聊天可以越来越越频繁🥺\n\n没有那么会提供情绪价值\n做这个是因为希望有好心人可以帮助一下窝\n　　　　　↓↓↓↓\n爸爸工作的工厂破产了现在在待业中\n现在大…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126412967340318721",
+            "3_2126412967331975168"
+          ]
+        },
+        "author_id": "1820986559694520320",
+        "conversation_id": "2126412980716007743",
+        "created_at": "2026-11-27T20:28:56.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T21:28:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126412980716007743"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/T6gRWZtPNU",
+              "end": 174,
+              "expanded_url": "https://x.com/n_ne373/status/2126412980716007743/photo/1",
+              "media_key": "3_2126412967340318721",
+              "start": 151,
+              "url": "https://t.co/T6gRWZtPNU"
+            },
+            {
+              "display_url": "pic.x.com/T6gRWZtPNU",
+              "end": 174,
+              "expanded_url": "https://x.com/n_ne373/status/2126412980716007743/photo/2",
+              "media_key": "3_2126412967331975168",
+              "start": 151,
+              "url": "https://t.co/T6gRWZtPNU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126412980716007743",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126412967340318721"
+          },
+          {
+            "media_key": "3_2126412967331975168"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1225,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "有木有妹子和同类想和我互关呀\n\n下面内容宣传一下我的纯 绿聊天🚪\n52好友位88开放朋友圈 \n爆米越多聊天可以越来越越频繁🥺\n\n没有那么会提供情绪价值\n做这个是因为希望有好心人可以帮助一下窝\n　　　　　↓↓↓↓\n爸爸工作的工厂破产了现在在待业中\n现在大学和弟弟一起一个月生活费1500实在不够花所以嗯 https://t.co/T6gRWZtPNU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2126726748104773934",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1757,
+          "following_count": 1061,
+          "like_count": 8043,
+          "listed_count": 1,
+          "media_count": 181,
+          "tweet_count": 3362
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-07T00:53:34.000Z",
+        "description": "纯绿🚪52/88",
+        "id": "1820986559694520320",
+        "is_identity_verified": false,
+        "location": "普通人です",
+        "most_recent_tweet_id": "2126659771462009216",
+        "name": "みず",
+        "pinned_tweet_id": "2125414527961596161",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1820986559694520320/1755058559",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2030056220367917056/2nll6Kpr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 588,
+          "following_count": 215,
+          "like_count": 8746,
+          "listed_count": 3,
+          "media_count": 54,
+          "tweet_count": 2704
+        },
+        "url": "",
+        "username": "n_ne373",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2128507283089056253",
+    "created_at": "2026-12-04T14:28:09.000Z",
+    "display_text_range": [
+      13,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T15:28:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128858901412237359"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1731883683735580672",
+          "start": 0,
+          "username": "Zzzzzz_0304"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128858901412237359",
+    "in_reply_to_user_id": "1731883683735580672",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128761158752784758",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Zzzzzz_0304 不是吧，给对方花完自己心里很开心而且也不是掏空自己拿付出去换爱呀，我觉得是给予型快乐吧"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2128507283089056253",
+        "created_at": "2026-12-04T14:28:09.000Z",
+        "display_text_range": [
+          13,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T15:28:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128858901412237359"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1731883683735580672",
+              "start": 0,
+              "username": "Zzzzzz_0304"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128858901412237359",
+        "in_reply_to_user_id": "1731883683735580672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128761158752784758",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Zzzzzz_0304 不是吧，给对方花完自己心里很开心而且也不是掏空自己拿付出去换爱呀，我觉得是给予型快乐吧"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1731883683735580672",
+        "conversation_id": "2128507283089056253",
+        "created_at": "2026-12-04T07:59:45.000Z",
+        "display_text_range": [
+          11,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T08:59:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128761158752784758"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1967234748704862208",
+              "start": 0,
+              "username": "yuri__ono"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128761158752784758",
+        "in_reply_to_user_id": "1967234748704862208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 87,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128507283089056253",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuri__ono 这算不算是奉献型人格"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 55,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 80,
+                "start": 71,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 96,
+                "start": 86,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2128858901412237359",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1763,
+          "following_count": 1061,
+          "like_count": 8171,
+          "listed_count": 1,
+          "media_count": 188,
+          "tweet_count": 3447
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-05T03:50:53.000Z",
+        "description": "",
+        "id": "1731883683735580672",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128855423960899994",
+        "name": "Zzzzzz💤",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1731883683735580672/1795712140",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125996668617416704/8e-_CYgN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10,
+          "following_count": 2,
+          "like_count": 510,
+          "listed_count": 0,
+          "media_count": 8,
+          "tweet_count": 88
+        },
+        "url": "",
+        "username": "Zzzzzz_0304",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2128707555774079393",
+    "created_at": "2026-12-05T03:32:36.000Z",
+    "display_text_range": [
+      8,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-05T04:32:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129056318313111631"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2120133763564986368",
+          "start": 0,
+          "username": "znjngl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129056318313111631",
+    "in_reply_to_user_id": "2120133763564986368",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128707555774079393",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@znjngl 很好。"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 11075,
+        "height": 1080,
+        "media_key": "13_2128707466741563392",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128707466741563392/img/S4u_GdRwmQgWLIvd.jpg",
+        "public_metrics": {
+          "view_count": 250238
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 288000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128707466741563392/vid/avc1/480x270/T2qfIsh5vFQgehcu.mp4?tag=14"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128707466741563392/vid/avc1/640x360/fZ2fqIUhPRIjX5Yl.mp4?tag=14"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2128707466741563392/vid/avc1/1280x720/wqcdQbCdv5AyhzL-.mp4?tag=14"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2128707466741563392/pl/rKFfva5ryFVJx0RC.m3u8?tag=14"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2128707555774079393",
+        "created_at": "2026-12-05T03:32:36.000Z",
+        "display_text_range": [
+          8,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T04:32:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129056318313111631"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2120133763564986368",
+              "start": 0,
+              "username": "znjngl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129056318313111631",
+        "in_reply_to_user_id": "2120133763564986368",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128707555774079393",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@znjngl 很好。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2128707466741563392"
+          ]
+        },
+        "author_id": "2120133763564986368",
+        "conversation_id": "2128707555774079393",
+        "created_at": "2026-12-04T04:26:45.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T05:26:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128707555774079393"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yrYyewCV0w",
+              "end": 53,
+              "expanded_url": "https://x.com/znjngl/status/2128707555774079393/video/1",
+              "media_key": "13_2128707466741563392",
+              "start": 30,
+              "url": "https://t.co/yrYyewCV0w"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128707555774079393",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "13_2128707466741563392"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 327,
+          "impression_count": 549261,
+          "like_count": 8690,
+          "quote_count": 23,
+          "reply_count": 376,
+          "retweet_count": 300
+        },
+        "reply_settings": "everyone",
+        "text": "내 임무는 매일 이런 중국의 생물을 홍보하는 것입니다 https://t.co/yrYyewCV0w"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 不聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 56,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 81,
+                "start": 72,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 97,
+                "start": 87,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2129056318313111631",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1763,
+          "following_count": 1064,
+          "like_count": 8288,
+          "listed_count": 1,
+          "media_count": 188,
+          "tweet_count": 3475
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-10T12:38:32.000Z",
+        "description": "人民的奶蛙，QQQB\n\nTranshumanism\n坚定纯洁 让党放心 甘于奉献 能拼善赢\n精干内行！甘做寒梅  傲雪斗霜",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mps.gov.cn",
+                "end": 23,
+                "expanded_url": "http://www.mps.gov.cn",
+                "start": 0,
+                "url": "https://t.co/Mq433yXdHt"
+              }
+            ]
+          }
+        },
+        "id": "2120133763564986368",
+        "is_identity_verified": false,
+        "location": "汪精卫的内裤",
+        "most_recent_tweet_id": "2129034177702244413",
+        "name": "世上最平静之人ᗜ - ᗜ",
+        "pinned_tweet_id": "2128811229984751874",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120133763564986368/1796401298",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127084709352177666/MwfzwTl1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1719,
+          "following_count": 37,
+          "like_count": 3206,
+          "listed_count": 0,
+          "media_count": 328,
+          "tweet_count": 988
+        },
+        "url": "https://t.co/Mq433yXdHt",
+        "username": "znjngl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

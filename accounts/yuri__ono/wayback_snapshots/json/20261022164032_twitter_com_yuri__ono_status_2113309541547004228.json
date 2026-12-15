@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2113309495174778883",
+        "3_2113309495216816128"
+      ]
+    },
+    "author_id": "1967234748704862208",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2113309541547004228",
+    "created_at": "2026-10-22T16:40:32.000Z",
+    "display_text_range": [
+      0,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T17:40:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113309541547004228"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/eqVMaxsAgH",
+          "end": 59,
+          "expanded_url": "https://x.com/yuri__ono/status/2113309541547004228/photo/1",
+          "media_key": "16_2113309495174778883",
+          "start": 36,
+          "url": "https://t.co/eqVMaxsAgH"
+        },
+        {
+          "display_url": "pic.x.com/eqVMaxsAgH",
+          "end": 59,
+          "expanded_url": "https://x.com/yuri__ono/status/2113309541547004228/photo/1",
+          "media_key": "3_2113309495216816128",
+          "start": 36,
+          "url": "https://t.co/eqVMaxsAgH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113309541547004228",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2113309495174778883"
+      },
+      {
+        "media_key": "3_2113309495216816128"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "好朋友给我编的头发呀，不过我头发有点短。留长一点明年拍应该会更好看嗯！ https://t.co/eqVMaxsAgH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 480,
+        "media_key": "16_2113309495174778883",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HVP7ygBaUAM0fgQ.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HVP7ygBaUAM0fgQ.mp4"
+          }
+        ],
+        "width": 362
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2113309495216816128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVP7ygLbwAA6pfJ.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2113309495174778883",
+            "3_2113309495216816128"
+          ]
+        },
+        "author_id": "1967234748704862208",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113309541547004228",
+        "created_at": "2026-10-22T16:40:32.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T17:40:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113309541547004228"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eqVMaxsAgH",
+              "end": 59,
+              "expanded_url": "https://x.com/yuri__ono/status/2113309541547004228/photo/1",
+              "media_key": "16_2113309495174778883",
+              "start": 36,
+              "url": "https://t.co/eqVMaxsAgH"
+            },
+            {
+              "display_url": "pic.x.com/eqVMaxsAgH",
+              "end": 59,
+              "expanded_url": "https://x.com/yuri__ono/status/2113309541547004228/photo/1",
+              "media_key": "3_2113309495216816128",
+              "start": 36,
+              "url": "https://t.co/eqVMaxsAgH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113309541547004228",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2113309495174778883"
+          },
+          {
+            "media_key": "3_2113309495216816128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好朋友给我编的头发呀，不过我头发有点短。留长一点明年拍应该会更好看嗯！ https://t.co/eqVMaxsAgH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2113309541547004228",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1672,
+          "following_count": 1022,
+          "like_count": 6710,
+          "listed_count": 1,
+          "media_count": 160,
+          "tweet_count": 2983
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

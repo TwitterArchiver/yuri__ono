@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2129612066218738072",
+    "created_at": "2026-12-06T16:20:57.000Z",
+    "display_text_range": [
+      0,
+      141
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T17:20:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129612066218738072"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1344404489051189248",
+          "start": 3,
+          "username": "friebbles"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129612066218738072",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3220
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129322730256286147",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @friebbles: ⠀⠀⠀\n             へ           ╱|、⠀  𝑜𝑢𝑐ℎ ?\n        ૮  -   ՛ ) つ(&gt;   &lt; 7  \n         /   ⁻  ៸          、˜〵     \n  乀 (ˍ,  ل…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2129612066218738072",
+        "created_at": "2026-12-06T16:20:57.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T17:20:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129612066218738072"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1344404489051189248",
+              "start": 3,
+              "username": "friebbles"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129612066218738072",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3220
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129322730256286147",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @friebbles: ⠀⠀⠀\n             へ           ╱|、⠀  𝑜𝑢𝑐ℎ ?\n        ૮  -   ՛ ) つ(&gt;   &lt; 7  \n         /   ⁻  ៸          、˜〵     \n  乀 (ˍ,  ل…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1344404489051189248",
+        "conversation_id": "2129322730256286147",
+        "created_at": "2026-12-05T21:11:14.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T22:11:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129322730256286147"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129322730256286147",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1861,
+          "impression_count": 264336,
+          "like_count": 9636,
+          "quote_count": 374,
+          "reply_count": 0,
+          "retweet_count": 3220
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "⠀⠀⠀\n             へ           ╱|、⠀  𝑜𝑢𝑐ℎ ?\n        ૮  -   ՛ ) つ(&gt;   &lt; 7  \n         /   ⁻  ៸          、˜〵     \n  乀 (ˍ,  ل            じしˍ,)ノ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 不聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 56,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 81,
+                "start": 72,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 97,
+                "start": 87,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2129612066218738072",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1765,
+          "following_count": 1065,
+          "like_count": 8438,
+          "listed_count": 1,
+          "media_count": 193,
+          "tweet_count": 3524
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-12-30T22:06:34.000Z",
+        "description": "𐔌 . ⠀𝑤𝑒𝑙𝑐𝑜𝑚𝑒 𝑡𝑜 𝑚𝑦 𝑝𝑖𝑛𝑘 & 𝑔𝑖𝑟𝑙𝑦 𝑤𝑜𝑟𝑙𝑑 ⠀ ᰔ ! ⠀ ૮ . . ྀིა",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "vgen.co/friebbles",
+                "end": 23,
+                "expanded_url": "https://vgen.co/friebbles",
+                "start": 0,
+                "url": "https://t.co/EAgCteC8RA"
+              }
+            ]
+          }
+        },
+        "id": "1344404489051189248",
+        "is_identity_verified": false,
+        "location": "friebblesx@gmail.com",
+        "most_recent_tweet_id": "2129322730256286147",
+        "name": "౨ৎ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1344404489051189248/1708111363",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1856432894475927553/yB6rYjFL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 94204,
+          "following_count": 14,
+          "like_count": 7802,
+          "listed_count": 358,
+          "media_count": 76,
+          "tweet_count": 2114
+        },
+        "url": "https://t.co/EAgCteC8RA",
+        "username": "friebbles",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

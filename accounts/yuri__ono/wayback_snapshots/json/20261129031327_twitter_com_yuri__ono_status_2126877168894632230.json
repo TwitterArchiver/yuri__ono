@@ -1,0 +1,213 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126877159327485952",
+        "3_2126877159289712640"
+      ]
+    },
+    "author_id": "1967234748704862208",
+    "conversation_id": "2126877168894632230",
+    "created_at": "2026-11-29T03:13:27.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-29T04:13:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126877168894632230"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/EEZ3S06Wu4",
+          "end": 41,
+          "expanded_url": "https://x.com/yuri__ono/status/2126877168894632230/photo/1",
+          "media_key": "3_2126877159327485952",
+          "start": 18,
+          "url": "https://t.co/EEZ3S06Wu4"
+        },
+        {
+          "display_url": "pic.x.com/EEZ3S06Wu4",
+          "end": 41,
+          "expanded_url": "https://x.com/yuri__ono/status/2126877168894632230/photo/2",
+          "media_key": "3_2126877159289712640",
+          "start": 18,
+          "url": "https://t.co/EEZ3S06Wu4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126877168894632230",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126877159327485952"
+      },
+      {
+        "media_key": "3_2126877159289712640"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "↖\n不好好读书你未来就会嫁给这种人 https://t.co/EEZ3S06Wu4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1560,
+        "media_key": "3_2126877159327485952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYQvgfqbUAAuT_O.jpg",
+        "width": 1170
+      },
+      {
+        "height": 1560,
+        "media_key": "3_2126877159289712640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYQvgfha8AAe9Jm.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126877159327485952",
+            "3_2126877159289712640"
+          ]
+        },
+        "author_id": "1967234748704862208",
+        "conversation_id": "2126877168894632230",
+        "created_at": "2026-11-29T03:13:27.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T04:13:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126877168894632230"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EEZ3S06Wu4",
+              "end": 41,
+              "expanded_url": "https://x.com/yuri__ono/status/2126877168894632230/photo/1",
+              "media_key": "3_2126877159327485952",
+              "start": 18,
+              "url": "https://t.co/EEZ3S06Wu4"
+            },
+            {
+              "display_url": "pic.x.com/EEZ3S06Wu4",
+              "end": 41,
+              "expanded_url": "https://x.com/yuri__ono/status/2126877168894632230/photo/2",
+              "media_key": "3_2126877159289712640",
+              "start": 18,
+              "url": "https://t.co/EEZ3S06Wu4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126877168894632230",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126877159327485952"
+          },
+          {
+            "media_key": "3_2126877159289712640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "↖\n不好好读书你未来就会嫁给这种人 https://t.co/EEZ3S06Wu4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2126877168894632230",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1755,
+          "following_count": 1060,
+          "like_count": 8064,
+          "listed_count": 1,
+          "media_count": 182,
+          "tweet_count": 3369
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

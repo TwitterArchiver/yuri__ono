@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2121455691726803121",
+    "created_at": "2026-11-14T04:10:26.000Z",
+    "display_text_range": [
+      0,
+      102
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T05:10:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121455691726803121"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2119436735243497472",
+          "start": 3,
+          "username": "yeeeeea99"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121455691726803121",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 151
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121187131876102470",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yeeeeea99: 我不需要你完美无瑕，我不需要你顶天立地，你只需要做一个无忧无虑的小孩呀，你做什么我都陪着你，鼓励你，夸夸你，你只需要站在那里，笑眯眯的看着我，我就想把一切都给你呀，我爱你呀。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2121455691726803121",
+        "created_at": "2026-11-14T04:10:26.000Z",
+        "display_text_range": [
+          0,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T05:10:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121455691726803121"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2119436735243497472",
+              "start": 3,
+              "username": "yeeeeea99"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121455691726803121",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 151
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121187131876102470",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yeeeeea99: 我不需要你完美无瑕，我不需要你顶天立地，你只需要做一个无忧无虑的小孩呀，你做什么我都陪着你，鼓励你，夸夸你，你只需要站在那里，笑眯眯的看着我，我就想把一切都给你呀，我爱你呀。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2119436735243497472",
+        "conversation_id": "2121187131876102470",
+        "created_at": "2026-11-13T10:23:16.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T11:23:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121187131876102470"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121187131876102470",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 96,
+          "impression_count": 17434,
+          "like_count": 875,
+          "quote_count": 11,
+          "reply_count": 27,
+          "retweet_count": 151
+        },
+        "reply_settings": "everyone",
+        "text": "我不需要你完美无瑕，我不需要你顶天立地，你只需要做一个无忧无虑的小孩呀，你做什么我都陪着你，鼓励你，夸夸你，你只需要站在那里，笑眯眯的看着我，我就想把一切都给你呀，我爱你呀。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2121455691726803121",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1751,
+          "following_count": 1055,
+          "like_count": 7445,
+          "listed_count": 1,
+          "media_count": 172,
+          "tweet_count": 3173
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-08T14:34:24.000Z",
+        "description": "又来看我，我爱你，照顾好自己",
+        "id": "2119436735243497472",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121428276153552989",
+        "name": "ミステリー",
+        "pinned_tweet_id": "2120077587909366117",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119436735243497472/1794148538",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119445111864266752/C0yBElJE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 125,
+          "following_count": 5,
+          "like_count": 118,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 187
+        },
+        "url": "",
+        "username": "yeeeeea99",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

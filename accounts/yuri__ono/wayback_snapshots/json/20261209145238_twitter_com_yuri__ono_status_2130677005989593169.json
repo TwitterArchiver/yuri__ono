@@ -1,0 +1,238 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2130677005989593169",
+    "created_at": "2026-12-09T14:52:38.000Z",
+    "display_text_range": [
+      0,
+      92
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T15:52:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130677005989593169"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2122254382876315648",
+          "start": 3,
+          "username": "benzhaibs"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130677005989593169",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 527
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130242234490708184",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @benzhaibs: 眼泪是很珍贵的东西，如果有一天，有个人会为了我掉眼泪，那她一定是非常非常非常在乎我吧。老天，请原谅我的冒昧，我要郑重地向你许愿，我想要一颗会为我哭泣的心。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2130677005989593169",
+        "created_at": "2026-12-09T14:52:38.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T15:52:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130677005989593169"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2122254382876315648",
+              "start": 3,
+              "username": "benzhaibs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130677005989593169",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 527
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130242234490708184",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @benzhaibs: 眼泪是很珍贵的东西，如果有一天，有个人会为了我掉眼泪，那她一定是非常非常非常在乎我吧。老天，请原谅我的冒昧，我要郑重地向你许愿，我想要一颗会为我哭泣的心。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2122254382876315648",
+        "conversation_id": "2130242234490708184",
+        "created_at": "2026-12-08T10:05:01.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-08T11:05:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130242234490708184"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130242234490708184",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 189,
+          "impression_count": 98545,
+          "like_count": 3918,
+          "quote_count": 34,
+          "reply_count": 39,
+          "retweet_count": 527
+        },
+        "reply_settings": "everyone",
+        "text": "眼泪是很珍贵的东西，如果有一天，有个人会为了我掉眼泪，那她一定是非常非常非常在乎我吧。老天，请原谅我的冒昧，我要郑重地向你许愿，我想要一颗会为我哭泣的心。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 不聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 56,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 81,
+                "start": 72,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 97,
+                "start": 87,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2130677005989593169",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1764,
+          "following_count": 1065,
+          "like_count": 8649,
+          "listed_count": 1,
+          "media_count": 193,
+          "tweet_count": 3579
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-16T09:05:20.000Z",
+        "description": "07 176 51kg 我玩过的游戏 手瓦s8赋能 王者85评2100 暗区 qq飞车 创魔\nhttps://t.co/6HUrM2AxfG  私信多会发视频读",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/benzhaibs",
+                "end": 70,
+                "expanded_url": "https://ngl.link/benzhaibs",
+                "start": 47,
+                "url": "https://t.co/6HUrM2AxfG"
+              }
+            ]
+          }
+        },
+        "id": "2122254382876315648",
+        "is_identity_verified": false,
+        "location": "🚪28.8绿",
+        "most_recent_tweet_id": "2130669918488297638",
+        "name": "唉",
+        "pinned_tweet_id": "2126148131155001697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2122254382876315648/1794825263",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123195036720623616/WfNGY4eN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 204,
+          "following_count": 0,
+          "like_count": 121,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 137
+        },
+        "url": "",
+        "username": "benzhaibs",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

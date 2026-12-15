@@ -1,0 +1,171 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111450020692254720"
+      ]
+    },
+    "author_id": "1967234748704862208",
+    "conversation_id": "2111450030213365924",
+    "created_at": "2026-10-17T13:31:30.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T14:31:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111450030213365924"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/8GOnkfDALC",
+          "end": 35,
+          "expanded_url": "https://x.com/yuri__ono/status/2111450030213365924/photo/1",
+          "media_key": "3_2111450020692254720",
+          "start": 12,
+          "url": "https://t.co/8GOnkfDALC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111450030213365924",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2111450020692254720"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "最喜欢低像素抓拍之人。 https://t.co/8GOnkfDALC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2111450020692254720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1gm1xaYAAfHKa.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111450020692254720"
+          ]
+        },
+        "author_id": "1967234748704862208",
+        "conversation_id": "2111450030213365924",
+        "created_at": "2026-10-17T13:31:30.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T14:31:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111450030213365924"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8GOnkfDALC",
+              "end": 35,
+              "expanded_url": "https://x.com/yuri__ono/status/2111450030213365924/photo/1",
+              "media_key": "3_2111450020692254720",
+              "start": 12,
+              "url": "https://t.co/8GOnkfDALC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111450030213365924",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111450020692254720"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "最喜欢低像素抓拍之人。 https://t.co/8GOnkfDALC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2111450030213365924",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1660,
+          "following_count": 1010,
+          "like_count": 6571,
+          "listed_count": 1,
+          "media_count": 150,
+          "tweet_count": 2915
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

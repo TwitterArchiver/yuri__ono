@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2120906641642258930",
+    "created_at": "2026-11-12T15:48:42.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T16:48:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120906641642258930"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1684477691351773184",
+          "start": 3,
+          "username": "3oic8"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120906641642258930",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4454
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120243216502997145",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @3oic8: fuck distance i wanna kiss u"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2120906641642258930",
+        "created_at": "2026-11-12T15:48:42.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T16:48:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120906641642258930"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1684477691351773184",
+              "start": 3,
+              "username": "3oic8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120906641642258930",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4454
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120243216502997145",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @3oic8: fuck distance i wanna kiss u"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1684477691351773184",
+        "conversation_id": "2120243216502997145",
+        "created_at": "2026-11-10T19:52:29.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T20:52:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120243216502997145"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120243216502997145",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1202,
+          "impression_count": 398743,
+          "like_count": 19545,
+          "quote_count": 196,
+          "reply_count": 45,
+          "retweet_count": 4454
+        },
+        "reply_settings": "everyone",
+        "text": "fuck distance i wanna kiss u"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2120906641642258930",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1754,
+          "following_count": 1054,
+          "like_count": 7247,
+          "listed_count": 1,
+          "media_count": 170,
+          "tweet_count": 3141
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-27T08:16:05.000Z",
+        "description": "",
+        "id": "1684477691351773184",
+        "is_identity_verified": false,
+        "location": "⭐️",
+        "most_recent_tweet_id": "2120876911643799797",
+        "name": ".",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684477691351773184/1793203993",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118723566883495936/UoNLQQLx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 367,
+          "following_count": 13,
+          "like_count": 896,
+          "listed_count": 1,
+          "media_count": 0,
+          "tweet_count": 178
+        },
+        "url": "",
+        "username": "3oic8",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

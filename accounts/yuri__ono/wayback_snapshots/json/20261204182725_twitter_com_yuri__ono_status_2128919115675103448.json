@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2128919115675103448",
+    "created_at": "2026-12-04T18:27:25.000Z",
+    "display_text_range": [
+      0,
+      139
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T19:27:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128919115675103448"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1107267217861668864",
+          "start": 3,
+          "username": "gether__To"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128919115675103448",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2101
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128617091276427621",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gether__To: 내 여친 진짜 개어이없고 괘씸함\n여친이랑 개싸워서 한 4일? 냉전상태였는데\n어제 술처마시고 집에 기어들어오더니\n깨-끗하게 씻고는 나 기절잠자고있는데 뒤에서 폭삭 안음\n내가 개빡쳐가지고 지금 뭐해? 했더니\n뭔 웅얼거리면서…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2128919115675103448",
+        "created_at": "2026-12-04T18:27:25.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T19:27:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128919115675103448"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1107267217861668864",
+              "start": 3,
+              "username": "gether__To"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128919115675103448",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2101
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128617091276427621",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gether__To: 내 여친 진짜 개어이없고 괘씸함\n여친이랑 개싸워서 한 4일? 냉전상태였는데\n어제 술처마시고 집에 기어들어오더니\n깨-끗하게 씻고는 나 기절잠자고있는데 뒤에서 폭삭 안음\n내가 개빡쳐가지고 지금 뭐해? 했더니\n뭔 웅얼거리면서…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1107267217861668864",
+        "conversation_id": "2128617091276427621",
+        "created_at": "2026-12-03T22:27:17.000Z",
+        "display_text_range": [
+          0,
+          152
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T23:27:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128617091276427621"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128617091276427621",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3002,
+          "impression_count": 3278099,
+          "like_count": 23202,
+          "quote_count": 1083,
+          "reply_count": 45,
+          "retweet_count": 2101
+        },
+        "reply_settings": "everyone",
+        "text": "내 여친 진짜 개어이없고 괘씸함\n여친이랑 개싸워서 한 4일? 냉전상태였는데\n어제 술처마시고 집에 기어들어오더니\n깨-끗하게 씻고는 나 기절잠자고있는데 뒤에서 폭삭 안음\n내가 개빡쳐가지고 지금 뭐해? 했더니\n뭔 웅얼거리면서 안았서&lt; 이러길래\n에휴 ㅅㅂ 이 상태로 화가풀림"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 不聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 56,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 81,
+                "start": 72,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 97,
+                "start": 87,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2128919115675103448",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1763,
+          "following_count": 1063,
+          "like_count": 8248,
+          "listed_count": 1,
+          "media_count": 188,
+          "tweet_count": 3468
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-03-17T13:07:31.000Z",
+        "description": "여자를 보면 튀어올라요",
+        "id": "1107267217861668864",
+        "is_identity_verified": false,
+        "location": "FUB Free",
+        "most_recent_tweet_id": "2128879991219974539",
+        "name": "터게더",
+        "pinned_tweet_id": "2007310013103255998",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1107267217861668864/1648943859",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077207550609739777/ORtPxXVq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 180,
+          "following_count": 88,
+          "like_count": 14985,
+          "listed_count": 3,
+          "media_count": 5540,
+          "tweet_count": 65149
+        },
+        "url": "",
+        "username": "gether__To",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

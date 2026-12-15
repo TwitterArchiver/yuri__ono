@@ -1,0 +1,319 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2129141178578969087",
+    "created_at": "2026-12-06T16:24:46.000Z",
+    "display_text_range": [
+      19,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T17:24:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129613025800032519"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2128689807333470208",
+          "start": 0,
+          "username": "Korookq"
+        },
+        {
+          "end": 18,
+          "id": "1831328988960034816",
+          "start": 9,
+          "username": "55ghcgxc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129613025800032519",
+    "in_reply_to_user_id": "2128689807333470208",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129141178578969087",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Korookq @55ghcgxc 有用多了。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2129141178578969087",
+        "created_at": "2026-12-06T16:24:46.000Z",
+        "display_text_range": [
+          19,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T17:24:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129613025800032519"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2128689807333470208",
+              "start": 0,
+              "username": "Korookq"
+            },
+            {
+              "end": 18,
+              "id": "1831328988960034816",
+              "start": 9,
+              "username": "55ghcgxc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129613025800032519",
+        "in_reply_to_user_id": "2128689807333470208",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129141178578969087",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Korookq @55ghcgxc 有用多了。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2128689807333470208",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for all fields of study, e.g., futurology, microbiology ",
+              "id": "164",
+              "name": "Fields of study"
+            },
+            "entity": {
+              "id": "1129090662622588930",
+              "name": "Psychology"
+            }
+          }
+        ],
+        "conversation_id": "2129141178578969087",
+        "created_at": "2026-12-05T09:09:49.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T10:09:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129141178578969087"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129141178578969087",
+        "lang": "es",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 233,
+          "impression_count": 116510,
+          "like_count": 16125,
+          "quote_count": 200,
+          "reply_count": 56,
+          "retweet_count": 5598
+        },
+        "reply_settings": "everyone",
+        "text": "Ir al psicólogo: ❎\nHacer una cuenta de Twitter para postear que te quieres suicidar: ✅"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 不聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 56,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 81,
+                "start": 72,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 97,
+                "start": 87,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2129613025800032519",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1765,
+          "following_count": 1065,
+          "like_count": 8466,
+          "listed_count": 1,
+          "media_count": 193,
+          "tweet_count": 3532
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-12-04T03:17:38.000Z",
+        "description": "𔓕    ⌗  𝐒𝙷𝚃𝚆𝚃  𖹭  ⌗ 𝐄𝙳𝚃𝚆𝚃  ⁘  ⌗ 𝐑𝙴𝙲𝙾𝚅𝙴𝚁𝚈    ────  ⫶⋱ㅤ★ㅤ⋰⫶   ⌗ 𝐒𝚄𝙸𝙲𝙸𝙳𝙴𝚃𝚆𝚃 ‹𝟹   𝐌𝐈𝐍𝐎𝐑  !!",
+        "id": "2128689807333470208",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129505420855156754",
+        "name": "ᰊ 𝙺𝙾𝚈𝙰 ★ Კ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2128689807333470208/1796461668",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129140675409264640/kAkvt5gv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20,
+          "following_count": 15,
+          "like_count": 148,
+          "listed_count": 0,
+          "media_count": 10,
+          "tweet_count": 150
+        },
+        "url": "",
+        "username": "Korookq",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-04T13:50:51.000Z",
+        "description": "女的｜08辍学精神病｜抽烟喝酒od割手｜想发什么就发什么少对别人指指点点｜🚪66|小号@WERRTTYNG",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 53,
+                "start": 43,
+                "username": "WERRTTYNG"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/55ghcgxc",
+                "end": 23,
+                "expanded_url": "https://ngl.link/55ghcgxc",
+                "start": 0,
+                "url": "https://t.co/3h8JwIgoIX"
+              }
+            ]
+          }
+        },
+        "id": "1831328988960034816",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129561734977568972",
+        "name": "如果把表面的爱称作爱的话",
+        "pinned_tweet_id": "2031454610016370865",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1831328988960034816/1763660420",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102078456628719617/GfyP-fy__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 267,
+          "following_count": 389,
+          "like_count": 1662,
+          "listed_count": 0,
+          "media_count": 60,
+          "tweet_count": 927
+        },
+        "url": "https://t.co/3h8JwIgoIX",
+        "username": "55ghcgxc",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

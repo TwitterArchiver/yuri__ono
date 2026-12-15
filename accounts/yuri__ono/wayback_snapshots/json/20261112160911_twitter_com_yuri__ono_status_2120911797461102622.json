@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2120911797461102622",
+    "created_at": "2026-11-12T16:09:11.000Z",
+    "display_text_range": [
+      0,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T17:09:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120911797461102622"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1515009320647553028",
+          "start": 3,
+          "username": "QiHva3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120911797461102622",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5686
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120215922585866500",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @QiHva3: 君の好きな人になりたいし君のトラウマになりたいし君の運命になりたい"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2120911797461102622",
+        "created_at": "2026-11-12T16:09:11.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T17:09:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120911797461102622"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1515009320647553028",
+              "start": 3,
+              "username": "QiHva3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120911797461102622",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5686
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120215922585866500",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @QiHva3: 君の好きな人になりたいし君のトラウマになりたいし君の運命になりたい"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1515009320647553028",
+        "conversation_id": "2120215922585866500",
+        "created_at": "2026-11-10T18:04:02.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T19:04:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120215922585866500"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120215922585866500",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2905,
+          "impression_count": 681229,
+          "like_count": 32141,
+          "quote_count": 1047,
+          "reply_count": 11,
+          "retweet_count": 5686
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "君の好きな人になりたいし君のトラウマになりたいし君の運命になりたい"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2120911797461102622",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1754,
+          "following_count": 1055,
+          "like_count": 7287,
+          "listed_count": 1,
+          "media_count": 170,
+          "tweet_count": 3145
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-15T16:49:58.000Z",
+        "description": "貴方の範囲でときめきましょう",
+        "id": "1515009320647553028",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120906628786753867",
+        "name": "御伽話",
+        "pinned_tweet_id": "1758823140082540949",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115617805919977472/TXxAAkSf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1789,
+          "following_count": 109,
+          "like_count": 40025,
+          "listed_count": 9,
+          "media_count": 11,
+          "tweet_count": 5390
+        },
+        "url": "",
+        "username": "QiHva3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

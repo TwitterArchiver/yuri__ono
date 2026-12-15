@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2121695345159835713",
+    "created_at": "2026-11-15T14:39:14.000Z",
+    "display_text_range": [
+      10,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T15:39:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121976324806029477"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1984371885216579586",
+          "start": 0,
+          "username": "strssdyt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121976324806029477",
+    "in_reply_to_user_id": "1984371885216579586",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121695345159835713",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@strssdyt 你喜欢的人是赵露思吗。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2121695345159835713",
+        "created_at": "2026-11-15T14:39:14.000Z",
+        "display_text_range": [
+          10,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T15:39:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121976324806029477"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1984371885216579586",
+              "start": 0,
+              "username": "strssdyt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121976324806029477",
+        "in_reply_to_user_id": "1984371885216579586",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121695345159835713",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@strssdyt 你喜欢的人是赵露思吗。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1984371885216579586",
+        "conversation_id": "2121695345159835713",
+        "created_at": "2026-11-14T20:02:44.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T21:02:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121695345159835713"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121695345159835713",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1155,
+          "impression_count": 198630,
+          "like_count": 21425,
+          "quote_count": 239,
+          "reply_count": 35,
+          "retweet_count": 2477
+        },
+        "reply_settings": "everyone",
+        "text": "developing a crush is so embarrassing, why do i look at the moon and think of you"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2121976324806029477",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1753,
+          "following_count": 1056,
+          "like_count": 7616,
+          "listed_count": 1,
+          "media_count": 172,
+          "tweet_count": 3200
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-31T21:28:54.000Z",
+        "description": "",
+        "id": "1984371885216579586",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121695345159835713",
+        "name": "່",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1984371885216579586/1787277022",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090609927211405313/sCSby3bM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 891,
+          "following_count": 28,
+          "like_count": 5962,
+          "listed_count": 2,
+          "media_count": 17,
+          "tweet_count": 2012
+        },
+        "url": "",
+        "username": "strssdyt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2128520770611769384",
+    "created_at": "2026-12-03T16:04:32.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-03T17:04:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128520770611769384"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1858576974064873475",
+          "start": 3,
+          "username": "jiakwaiii"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128520770611769384",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 81
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127816759910830176",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jiakwaiii: 群里有个姐妹辱起女来那叫一个妙语连珠 但让她阴阳男人一句呢 她就变成文盲了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2128520770611769384",
+        "created_at": "2026-12-03T16:04:32.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T17:04:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128520770611769384"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1858576974064873475",
+              "start": 3,
+              "username": "jiakwaiii"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128520770611769384",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 81
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127816759910830176",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jiakwaiii: 群里有个姐妹辱起女来那叫一个妙语连珠 但让她阴阳男人一句呢 她就变成文盲了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1858576974064873475",
+        "conversation_id": "2127816759910830176",
+        "created_at": "2026-12-01T17:27:03.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T18:27:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127816759910830176"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127816759910830176",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 37,
+          "impression_count": 117038,
+          "like_count": 4503,
+          "quote_count": 13,
+          "reply_count": 51,
+          "retweet_count": 81
+        },
+        "reply_settings": "everyone",
+        "text": "群里有个姐妹辱起女来那叫一个妙语连珠 但让她阴阳男人一句呢 她就变成文盲了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 55,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 80,
+                "start": 71,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 96,
+                "start": 86,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2128520770611769384",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1760,
+          "following_count": 1063,
+          "like_count": 8146,
+          "listed_count": 1,
+          "media_count": 188,
+          "tweet_count": 3441
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-18T18:24:35.000Z",
+        "description": "我已经死了 死者为大",
+        "id": "1858576974064873475",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2128484904300388837",
+        "name": "佳天帝",
+        "pinned_tweet_id": "2123720732559692010",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1858576974064873475/1792611365",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128363807663915008/AIfcp-dY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 529,
+          "following_count": 41,
+          "like_count": 747,
+          "listed_count": 1,
+          "media_count": 47,
+          "tweet_count": 287
+        },
+        "url": "",
+        "username": "jiakwaiii",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

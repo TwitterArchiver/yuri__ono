@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2121642196873187823",
+    "created_at": "2026-11-15T17:13:27.000Z",
+    "display_text_range": [
+      12,
+      45
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T18:13:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122015131102253339"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1895429473060917249",
+          "start": 0,
+          "username": "miao520522"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122015131102253339",
+    "in_reply_to_user_id": "1895429473060917249",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122011811138744361",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@miao520522 原来如此。辞职之后大睡特睡一下然后奖励自己吃顿好的o(｀ω´ )o"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2121642196873187823",
+        "created_at": "2026-11-15T17:13:27.000Z",
+        "display_text_range": [
+          12,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T18:13:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122015131102253339"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1895429473060917249",
+              "start": 0,
+              "username": "miao520522"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122015131102253339",
+        "in_reply_to_user_id": "1895429473060917249",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122011811138744361",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@miao520522 原来如此。辞职之后大睡特睡一下然后奖励自己吃顿好的o(｀ω´ )o"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1895429473060917249",
+        "conversation_id": "2121642196873187823",
+        "created_at": "2026-11-15T17:00:15.000Z",
+        "display_text_range": [
+          11,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T18:00:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122011811138744361"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1967234748704862208",
+              "start": 0,
+              "username": "yuri__ono"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122011811138744361",
+        "in_reply_to_user_id": "1967234748704862208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121972798172414288",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuri__ono 兼职22号就辞职了，最后几天今天好忙好忙好累好累"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2122015131102253339",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1753,
+          "following_count": 1056,
+          "like_count": 7711,
+          "listed_count": 1,
+          "media_count": 172,
+          "tweet_count": 3208
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-28T11:03:03.000Z",
+        "description": "💤｜a boy ｜如果我也变成一条鱼꒦ິ^꒦ິ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/trustyou1",
+                "end": 23,
+                "expanded_url": "http://ngl.link/trustyou1",
+                "start": 0,
+                "url": "https://t.co/BTyGip9f5U"
+              }
+            ]
+          }
+        },
+        "id": "1895429473060917249",
+        "is_identity_verified": false,
+        "location": "你的心里",
+        "most_recent_tweet_id": "2122012737693978718",
+        "name": "𝑇𝑟𝑢𝑠𝑡𝑦𝑜𝑢",
+        "pinned_tweet_id": "2059235107710636469",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1895429473060917249/1740872083",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1999766900746907650/_Vq6x8xE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1281,
+          "following_count": 42,
+          "like_count": 9181,
+          "listed_count": 2,
+          "media_count": 156,
+          "tweet_count": 2574
+        },
+        "url": "https://t.co/BTyGip9f5U",
+        "username": "miao520522",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

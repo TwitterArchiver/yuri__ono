@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2114390548958396787",
+    "created_at": "2026-10-25T16:16:05.000Z",
+    "display_text_range": [
+      0,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-25T17:16:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114390548958396787"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2052082773197004800",
+          "start": 3,
+          "username": "KenKanekha"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114390548958396787",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 54
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114190621036740727",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @KenKanekha: 他是个满分男 但是你看到了他的推特回复"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2114390548958396787",
+        "created_at": "2026-10-25T16:16:05.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T17:16:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114390548958396787"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2052082773197004800",
+              "start": 3,
+              "username": "KenKanekha"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114390548958396787",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 54
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114190621036740727",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @KenKanekha: 他是个满分男 但是你看到了他的推特回复"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2052082773197004800",
+        "conversation_id": "2114190621036740727",
+        "created_at": "2026-10-25T03:01:38.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T04:01:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114190621036740727"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114190621036740727",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 40491,
+          "like_count": 682,
+          "quote_count": 16,
+          "reply_count": 111,
+          "retweet_count": 54
+        },
+        "reply_settings": "everyone",
+        "text": "他是个满分男 但是你看到了他的推特回复"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2114390548958396787",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1678,
+          "following_count": 1025,
+          "like_count": 6764,
+          "listed_count": 1,
+          "media_count": 162,
+          "tweet_count": 3005
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-06T17:50:20.000Z",
+        "description": "Я не знаю",
+        "id": "2052082773197004800",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114331729515385048",
+        "name": "咬",
+        "pinned_tweet_id": "2112913437789650966",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2052082773197004800/1778090199",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112008416197824512/cvMKUGb0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 42,
+          "following_count": 3,
+          "like_count": 108,
+          "listed_count": 0,
+          "media_count": 39,
+          "tweet_count": 364
+        },
+        "url": "",
+        "username": "KenKanekha",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

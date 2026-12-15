@@ -1,0 +1,176 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111487742047875072"
+      ]
+    },
+    "author_id": "1967234748704862208",
+    "conversation_id": "2111487756518273077",
+    "created_at": "2026-10-17T16:01:25.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T17:01:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111487756518273077"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/g8EKBusZdg",
+          "end": 47,
+          "expanded_url": "https://x.com/yuri__ono/status/2111487756518273077/photo/1",
+          "media_key": "3_2111487742047875072",
+          "start": 24,
+          "url": "https://t.co/g8EKBusZdg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111487756518273077",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111487742047875072"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我一直以来的疑问。大家觉得我是偏姐还是妹呀🌚❓ https://t.co/g8EKBusZdg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 878,
+        "media_key": "3_2111487742047875072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU2C6gxa8AAInDg.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111487742047875072"
+          ]
+        },
+        "author_id": "1967234748704862208",
+        "conversation_id": "2111487756518273077",
+        "created_at": "2026-10-17T16:01:25.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:01:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111487756518273077"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/g8EKBusZdg",
+              "end": 47,
+              "expanded_url": "https://x.com/yuri__ono/status/2111487756518273077/photo/1",
+              "media_key": "3_2111487742047875072",
+              "start": 24,
+              "url": "https://t.co/g8EKBusZdg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111487756518273077",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111487742047875072"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我一直以来的疑问。大家觉得我是偏姐还是妹呀🌚❓ https://t.co/g8EKBusZdg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2111487756518273077",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1665,
+          "following_count": 1012,
+          "like_count": 6598,
+          "listed_count": 1,
+          "media_count": 154,
+          "tweet_count": 2931
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

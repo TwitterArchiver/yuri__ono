@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2118750462522298690",
+    "created_at": "2026-11-07T17:14:24.000Z",
+    "display_text_range": [
+      26,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T18:14:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119116269039579277"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2079190862861312000",
+          "start": 0,
+          "username": "doggyi_2026"
+        },
+        {
+          "end": 25,
+          "id": "2071924874163912704",
+          "start": 13,
+          "username": "AIAIFOREVER"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119116269039579277",
+    "in_reply_to_user_id": "2079190862861312000",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118750462522298690",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@doggyi_2026 @AIAIFOREVER 总有一天我也要销号跑路。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2118750462522298690",
+        "created_at": "2026-11-07T17:14:24.000Z",
+        "display_text_range": [
+          26,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T18:14:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119116269039579277"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2079190862861312000",
+              "start": 0,
+              "username": "doggyi_2026"
+            },
+            {
+              "end": 25,
+              "id": "2071924874163912704",
+              "start": 13,
+              "username": "AIAIFOREVER"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119116269039579277",
+        "in_reply_to_user_id": "2079190862861312000",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118750462522298690",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@doggyi_2026 @AIAIFOREVER 总有一天我也要销号跑路。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2079190862861312000",
+        "conversation_id": "2118750462522298690",
+        "created_at": "2026-11-06T17:00:49.000Z",
+        "display_text_range": [
+          0,
+          139
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T18:00:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118750462522298690"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118750462522298690",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 337,
+          "impression_count": 132891,
+          "like_count": 2305,
+          "quote_count": 52,
+          "reply_count": 105,
+          "retweet_count": 203
+        },
+        "reply_settings": "everyone",
+        "text": "在推特，一个人一旦销号，就再也点不进他的个人主页，也找不到他发的任何一句话，就好像这个人从来没有存在过。但如果你和他发过私信，你们的对话框和历史记录却会被保留，并且仍然可以继续发，不会有任何系统提示阻止你。只不过发出去的话永远是已发送，再也不会被已读了。这个人永远不会再出现了。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2119116269039579277",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1758,
+          "following_count": 1058,
+          "like_count": 7158,
+          "listed_count": 1,
+          "media_count": 170,
+          "tweet_count": 3114
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-20T13:07:10.000Z",
+        "description": "有主有男友/欢迎交友，但不保证回应质量/礼貌用语，平等沟通，发私信时请不要把我当成小动物/不看裸照，不发任何照片",
+        "id": "2079190862861312000",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119025750305337432",
+        "name": "⪩. .⪨",
+        "pinned_tweet_id": "2117859323434910206",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2079190862861312000/1786885073",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088869860822380544/hLL8dB29_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 259,
+          "following_count": 59,
+          "like_count": 85,
+          "listed_count": 0,
+          "media_count": 24,
+          "tweet_count": 1207
+        },
+        "url": "",
+        "username": "doggyi_2026",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-30T11:53:36.000Z",
+        "description": "叫我小艾就好\n我是女聲優癡\n品客死远点，健全比死远点\n餐券嗑藥负能碎碎念tv \n\n🚪52/128",
+        "id": "2071924874163912704",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118909358545514609",
+        "name": "8964‖霸王龍愛吃三角龍",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2071924874163912704/1785820576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097650057344700416/vM_Yamtj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 498,
+          "following_count": 446,
+          "like_count": 12208,
+          "listed_count": 0,
+          "media_count": 124,
+          "tweet_count": 2727
+        },
+        "url": "",
+        "username": "AIAIFOREVER",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2129420332658512249",
+    "created_at": "2026-12-06T03:39:04.000Z",
+    "display_text_range": [
+      0,
+      138
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T04:39:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129420332658512249"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1567002552138608640",
+          "start": 3,
+          "username": "yu_10228"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129420332658512249",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 11
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128911569987965106",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yu_10228: 我对我男朋友的标准 每天夸我漂亮可爱每天说爱我喜欢我 只能跟我打电话聊天不准跟别人聊天关注列表只有我和朋友 不准夸别人只能夸我 每次必须跟我报备去干嘛上厕所吃饭洗澡玩游戏必须告诉我 游戏不准跟别的女孩子玩只能跟我玩 如果他的世界只有我就更好了呀嘿嘿"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2129420332658512249",
+        "created_at": "2026-12-06T03:39:04.000Z",
+        "display_text_range": [
+          0,
+          138
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T04:39:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129420332658512249"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1567002552138608640",
+              "start": 3,
+              "username": "yu_10228"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129420332658512249",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128911569987965106",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yu_10228: 我对我男朋友的标准 每天夸我漂亮可爱每天说爱我喜欢我 只能跟我打电话聊天不准跟别人聊天关注列表只有我和朋友 不准夸别人只能夸我 每次必须跟我报备去干嘛上厕所吃饭洗澡玩游戏必须告诉我 游戏不准跟别的女孩子玩只能跟我玩 如果他的世界只有我就更好了呀嘿嘿"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1567002552138608640",
+        "conversation_id": "2128911569987965106",
+        "created_at": "2026-12-04T17:57:26.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T18:57:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128911569987965106"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128911569987965106",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 5633,
+          "like_count": 121,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "我对我男朋友的标准 每天夸我漂亮可爱每天说爱我喜欢我 只能跟我打电话聊天不准跟别人聊天关注列表只有我和朋友 不准夸别人只能夸我 每次必须跟我报备去干嘛上厕所吃饭洗澡玩游戏必须告诉我 游戏不准跟别的女孩子玩只能跟我玩 如果他的世界只有我就更好了呀嘿嘿"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 不聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 56,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 81,
+                "start": 72,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 97,
+                "start": 87,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2129420332658512249",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1764,
+          "following_count": 1065,
+          "like_count": 8348,
+          "listed_count": 1,
+          "media_count": 191,
+          "tweet_count": 3502
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-06T04:11:46.000Z",
+        "description": "",
+        "id": "1567002552138608640",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129401209257861178",
+        "name": "Yu",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1567002552138608640/1793619412",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126806112616017920/G8_EbKAw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 207,
+          "following_count": 19,
+          "like_count": 352,
+          "listed_count": 0,
+          "media_count": 62,
+          "tweet_count": 3489
+        },
+        "url": "",
+        "username": "yu_10228",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

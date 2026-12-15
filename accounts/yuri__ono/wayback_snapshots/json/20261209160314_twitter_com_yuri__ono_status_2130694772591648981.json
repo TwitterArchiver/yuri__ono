@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2130694772591648981",
+    "created_at": "2026-12-09T16:03:14.000Z",
+    "display_text_range": [
+      0,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T17:03:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130694772591648981"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2077260439151599616",
+          "start": 3,
+          "username": "n9vqr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130694772591648981",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5586
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130496808342421798",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @n9vqr: ネッ友は1年関係続けばいい方"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2130694772591648981",
+        "created_at": "2026-12-09T16:03:14.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T17:03:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130694772591648981"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2077260439151599616",
+              "start": 3,
+              "username": "n9vqr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130694772591648981",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5586
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130496808342421798",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @n9vqr: ネッ友は1年関係続けばいい方"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077260439151599616",
+        "conversation_id": "2130496808342421798",
+        "created_at": "2026-12-09T02:56:36.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T03:56:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130496808342421798"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130496808342421798",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2540,
+          "impression_count": 2607931,
+          "like_count": 53428,
+          "quote_count": 11384,
+          "reply_count": 166,
+          "retweet_count": 5586
+        },
+        "reply_settings": "everyone",
+        "text": "ネッ友は1年関係続けばいい方"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 不聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 56,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 81,
+                "start": 72,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 97,
+                "start": 87,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2130694772591648981",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1765,
+          "following_count": 1065,
+          "like_count": 8684,
+          "listed_count": 1,
+          "media_count": 193,
+          "tweet_count": 3585
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-15T05:15:33.000Z",
+        "description": "ツイ廃界隈\nこっちもフォローして▶︎ @yr8nq",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 25,
+                "start": 19,
+                "username": "yr8nq"
+              }
+            ]
+          }
+        },
+        "id": "2077260439151599616",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130677827343466721",
+        "name": "natomi",
+        "pinned_tweet_id": "2125505064039264600",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2077260439151599616/1796503852",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125505864312500224/OIUz1pK0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 161,
+          "following_count": 121,
+          "like_count": 340,
+          "listed_count": 0,
+          "media_count": 27,
+          "tweet_count": 220
+        },
+        "url": "",
+        "username": "n9vqr",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

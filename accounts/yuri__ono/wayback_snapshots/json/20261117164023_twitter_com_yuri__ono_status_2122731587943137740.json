@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2122731587943137740",
+    "created_at": "2026-11-17T16:40:23.000Z",
+    "display_text_range": [
+      0,
+      105
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T17:40:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122731587943137740"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2085047812019064832",
+          "start": 3,
+          "username": "Rainyonto"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122731587943137740",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1342
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122172630019309926",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Rainyonto: 性压抑尚可自己解决，那爱压抑呢，想把头靠在你的脖颈 说一些暧昧的话，用指尖在你的手掌写下我的名字，从额头一直吻到胸前，想记住你瞳孔的颜色 脉搏的跳动 身上的味道，爱要如何自己消解…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2122731587943137740",
+        "created_at": "2026-11-17T16:40:23.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T17:40:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122731587943137740"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2085047812019064832",
+              "start": 3,
+              "username": "Rainyonto"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122731587943137740",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1342
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122172630019309926",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Rainyonto: 性压抑尚可自己解决，那爱压抑呢，想把头靠在你的脖颈 说一些暧昧的话，用指尖在你的手掌写下我的名字，从额头一直吻到胸前，想记住你瞳孔的颜色 脉搏的跳动 身上的味道，爱要如何自己消解…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2085047812019064832",
+        "conversation_id": "2122172630019309926",
+        "created_at": "2026-11-16T03:39:17.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T04:39:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122172630019309926"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122172630019309926",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1010,
+          "impression_count": 274498,
+          "like_count": 11088,
+          "quote_count": 146,
+          "reply_count": 362,
+          "retweet_count": 1342
+        },
+        "reply_settings": "everyone",
+        "text": "性压抑尚可自己解决，那爱压抑呢，想把头靠在你的脖颈 说一些暧昧的话，用指尖在你的手掌写下我的名字，从额头一直吻到胸前，想记住你瞳孔的颜色 脉搏的跳动 身上的味道，爱要如何自己消解…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2122731587943137740",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1751,
+          "following_count": 1055,
+          "like_count": 7722,
+          "listed_count": 1,
+          "media_count": 173,
+          "tweet_count": 3220
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-05T16:59:50.000Z",
+        "description": "痴心绝对",
+        "id": "2085047812019064832",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122728616324993532",
+        "name": "Rain",
+        "pinned_tweet_id": "2122161502174228689",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085047812019064832/1788762887",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120205208144023552/f_bpgdj__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 285,
+          "following_count": 25,
+          "like_count": 508,
+          "listed_count": 1,
+          "media_count": 20,
+          "tweet_count": 296
+        },
+        "url": "",
+        "username": "Rainyonto",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2129565698888483317",
+    "created_at": "2026-12-06T16:47:28.000Z",
+    "display_text_range": [
+      7,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T17:47:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129618739004154103"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "1422847407939674119",
+          "start": 0,
+          "username": "C7Hj4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129618739004154103",
+    "in_reply_to_user_id": "1422847407939674119",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129565698888483317",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@C7Hj4 你很棒啦，面对恶评真的是束手无策。我会难受好几天一直在想（ ｉ _ ｉ ）不过慢慢释怀了（其实是骂过我的人最后账号都被冻结了好酥服呀）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2129565698888483317",
+        "created_at": "2026-12-06T16:47:28.000Z",
+        "display_text_range": [
+          7,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T17:47:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129618739004154103"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "1422847407939674119",
+              "start": 0,
+              "username": "C7Hj4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129618739004154103",
+        "in_reply_to_user_id": "1422847407939674119",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129565698888483317",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@C7Hj4 你很棒啦，面对恶评真的是束手无策。我会难受好几天一直在想（ ｉ _ ｉ ）不过慢慢释怀了（其实是骂过我的人最后账号都被冻结了好酥服呀）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1422847407939674119",
+        "conversation_id": "2129565698888483317",
+        "created_at": "2026-12-06T13:16:42.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T14:16:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129565698888483317"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129565698888483317",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 449,
+          "like_count": 7,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "推上被人骂了就是会想哭，又怎么样呢，我没办法强大到对那些恶评无动于衷，接纳自己敏感的情绪～"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 不聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 56,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 81,
+                "start": 72,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 97,
+                "start": 87,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2129618739004154103",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1766,
+          "following_count": 1065,
+          "like_count": 8550,
+          "listed_count": 1,
+          "media_count": 193,
+          "tweet_count": 3559
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-08-04T09:10:41.000Z",
+        "description": "05 INFP男生 有点社恐 🇦🇺读书ing\n金融｜AI赋能出海｜海外自媒体运营\n日常分享｜情感交流｜二次元\n喷子拉黑处理哈",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/%E6%B8%85%E6%9…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/%E6%B8%85%E6%98%BC",
+                "start": 0,
+                "url": "https://t.co/gSTckK9bBG"
+              }
+            ]
+          }
+        },
+        "id": "1422847407939674119",
+        "is_identity_verified": false,
+        "location": "Sydney, New South Wales",
+        "most_recent_tweet_id": "2129602487607030224",
+        "name": "清昼",
+        "pinned_tweet_id": "2102168224800604171",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1422847407939674119/1790081275",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113118844286050304/RrXnVuW3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2484,
+          "following_count": 3407,
+          "like_count": 5144,
+          "listed_count": 3,
+          "media_count": 585,
+          "tweet_count": 3206
+        },
+        "url": "https://t.co/gSTckK9bBG",
+        "username": "C7Hj4",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

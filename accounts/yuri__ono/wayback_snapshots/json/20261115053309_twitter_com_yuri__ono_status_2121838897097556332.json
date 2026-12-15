@@ -1,0 +1,319 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2121724931318722876",
+    "created_at": "2026-11-15T05:33:09.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T06:33:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121838897097556332"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "716665416202854400",
+          "start": 0,
+          "username": "nyankorooow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121838897097556332",
+    "in_reply_to_user_id": "716665416202854400",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121724931318722876",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nyankorooow 小恐龙"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1402,
+        "media_key": "3_2121724928323952641",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXHhlLfXIAEkGas.jpg",
+        "width": 1122
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2121724931318722876",
+        "created_at": "2026-11-15T05:33:09.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T06:33:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121838897097556332"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "716665416202854400",
+              "start": 0,
+              "username": "nyankorooow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121838897097556332",
+        "in_reply_to_user_id": "716665416202854400",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121724931318722876",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nyankorooow 小恐龙"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121724928323952641"
+          ]
+        },
+        "author_id": "716665416202854400",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Franchises which span multiple forms of media like 'Harry Potter'",
+              "id": "130",
+              "name": "Multimedia Franchise"
+            },
+            "entity": {
+              "id": "1295709217467191297",
+              "name": "Godzilla"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1074757527995277313",
+              "name": "Entertainment franchises"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1248370550247849988",
+              "name": "Tokusatsu"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1295709217467191297",
+              "name": "Godzilla"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1296035544485392384",
+              "name": "Kaiju"
+            }
+          }
+        ],
+        "conversation_id": "2121724931318722876",
+        "created_at": "2026-11-14T22:00:18.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T23:00:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121724931318722876"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/QYQwUfIa5X",
+              "end": 41,
+              "expanded_url": "https://x.com/nyankorooow/status/2121724931318722876/photo/1",
+              "media_key": "3_2121724928323952641",
+              "start": 18,
+              "url": "https://t.co/QYQwUfIa5X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121724931318722876",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121724928323952641"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27392,
+          "impression_count": 6732085,
+          "like_count": 496800,
+          "quote_count": 1522,
+          "reply_count": 1297,
+          "retweet_count": 65675
+        },
+        "reply_settings": "everyone",
+        "text": "ゴジラ、襲来。\n\nニャジラ、就寝。 https://t.co/QYQwUfIa5X"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2121838897097556332",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1754,
+          "following_count": 1057,
+          "like_count": 7508,
+          "listed_count": 1,
+          "media_count": 172,
+          "tweet_count": 3185
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-04-03T16:35:25.000Z",
+        "description": "癒やしの瞬間と猫あるあるを毎日お届け\n無断転載・商用利用禁止🚫\n発見次第、権利侵害報告します\n猫写真・動画のタレコミや掲載依頼はDMまで🐈",
+        "id": "716665416202854400",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121838132756668648",
+        "name": "にゃん太郎｜猫画像｜Funny Cats",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/716665416202854400/1790248469",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119457963031375872/C5LGjTEv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40792,
+          "following_count": 7446,
+          "like_count": 404,
+          "listed_count": 345,
+          "media_count": 8256,
+          "tweet_count": 8647
+        },
+        "url": "",
+        "username": "nyankorooow",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

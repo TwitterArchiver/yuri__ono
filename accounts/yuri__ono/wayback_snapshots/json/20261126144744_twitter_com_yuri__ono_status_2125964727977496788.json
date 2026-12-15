@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125767938556952576"
+      ],
+      "media_source_tweet_id": [
+        "2125767950099722657"
+      ]
+    },
+    "author_id": "1967234748704862208",
+    "conversation_id": "2125964727977496788",
+    "created_at": "2026-11-26T14:47:44.000Z",
+    "display_text_range": [
+      0,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T15:47:44.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125964727977496788"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "222251146",
+          "start": 3,
+          "username": "o01MAS"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/5VRRdlhjP5",
+          "end": 35,
+          "expanded_url": "https://x.com/o01MAS/status/2125767950099722657/photo/1",
+          "media_key": "3_2125767938556952576",
+          "start": 12,
+          "url": "https://t.co/5VRRdlhjP5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125964727977496788",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2125767938556952576"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 164
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125767950099722657",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @o01MAS: https://t.co/5VRRdlhjP5"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 747,
+        "media_key": "3_2125767938556952576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYA-rWSaAAA9zmx.jpg",
+        "width": 750
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125767938556952576"
+          ],
+          "media_source_tweet_id": [
+            "2125767950099722657"
+          ]
+        },
+        "author_id": "1967234748704862208",
+        "conversation_id": "2125964727977496788",
+        "created_at": "2026-11-26T14:47:44.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T15:47:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125964727977496788"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "222251146",
+              "start": 3,
+              "username": "o01MAS"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5VRRdlhjP5",
+              "end": 35,
+              "expanded_url": "https://x.com/o01MAS/status/2125767950099722657/photo/1",
+              "media_key": "3_2125767938556952576",
+              "start": 12,
+              "url": "https://t.co/5VRRdlhjP5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125964727977496788",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2125767938556952576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 164
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125767950099722657",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @o01MAS: https://t.co/5VRRdlhjP5"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125767938556952576"
+          ]
+        },
+        "author_id": "222251146",
+        "conversation_id": "2125767950099722657",
+        "created_at": "2026-11-26T01:45:48.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T02:45:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125767950099722657"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5VRRdlhjP5",
+              "end": 23,
+              "expanded_url": "https://x.com/o01MAS/status/2125767950099722657/photo/1",
+              "media_key": "3_2125767938556952576",
+              "start": 0,
+              "url": "https://t.co/5VRRdlhjP5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125767950099722657",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2125767938556952576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 188,
+          "impression_count": 18727,
+          "like_count": 1628,
+          "quote_count": 12,
+          "reply_count": 0,
+          "retweet_count": 164
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "https://t.co/5VRRdlhjP5"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2125964727977496788",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1758,
+          "following_count": 1060,
+          "like_count": 7927,
+          "listed_count": 1,
+          "media_count": 179,
+          "tweet_count": 3325
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-12-02T21:49:24.000Z",
+        "description": "毎日の漫画投稿",
+        "id": "222251146",
+        "is_identity_verified": false,
+        "location": "日本",
+        "most_recent_tweet_id": "2125767950099722657",
+        "name": "⃟",
+        "pinned_tweet_id": "2110666606322069751",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/222251146/1791612731",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108802708434210816/lodzOLrc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1044,
+          "following_count": 0,
+          "like_count": 157,
+          "listed_count": 4,
+          "media_count": 17,
+          "tweet_count": 22
+        },
+        "url": "",
+        "username": "o01MAS",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

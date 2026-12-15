@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2116555155315577190",
+    "created_at": "2026-10-31T16:53:50.000Z",
+    "display_text_range": [
+      9,
+      32
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T17:53:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116574380411220204"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1592816174567370753",
+          "start": 0,
+          "username": "tsupttt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116574380411220204",
+    "in_reply_to_user_id": "1592816174567370753",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116570490810827065",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tsupttt 没有诶外套是我妈妈买的 你可以识图搜索一下呀？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2116555155315577190",
+        "created_at": "2026-10-31T16:53:50.000Z",
+        "display_text_range": [
+          9,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T17:53:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116574380411220204"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1592816174567370753",
+              "start": 0,
+              "username": "tsupttt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116574380411220204",
+        "in_reply_to_user_id": "1592816174567370753",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116570490810827065",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tsupttt 没有诶外套是我妈妈买的 你可以识图搜索一下呀？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1592816174567370753",
+        "conversation_id": "2116555155315577190",
+        "created_at": "2026-10-31T16:38:23.000Z",
+        "display_text_range": [
+          11,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T17:38:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116570490810827065"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1967234748704862208",
+              "start": 0,
+              "username": "yuri__ono"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116570490810827065",
+        "in_reply_to_user_id": "1967234748704862208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116555155315577190",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuri__ono 外套有链接吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2116574380411220204",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1683,
+          "following_count": 1031,
+          "like_count": 6833,
+          "listed_count": 1,
+          "media_count": 166,
+          "tweet_count": 3037
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-16T09:45:58.000Z",
+        "description": "🥲\ninfp\n随便问：https://t.co/5i20nR0rdI",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ccnn69472",
+                "end": 34,
+                "expanded_url": "https://ngl.link/ccnn69472",
+                "start": 11,
+                "url": "https://t.co/5i20nR0rdI"
+              }
+            ]
+          }
+        },
+        "id": "1592816174567370753",
+        "is_identity_verified": false,
+        "location": "无人在意",
+        "most_recent_tweet_id": "2116572183531291119",
+        "name": "ccnn",
+        "pinned_tweet_id": "2111140502234145255",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108596016828338179/XOCzWeNT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14,
+          "following_count": 19,
+          "like_count": 480,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 691
+        },
+        "url": "",
+        "username": "tsupttt",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2129362009443405824"
+      ],
+      "media_source_tweet_id": [
+        "2129362128251556208"
+      ]
+    },
+    "author_id": "1967234748704862208",
+    "conversation_id": "2129609057938141211",
+    "created_at": "2026-12-06T16:09:00.000Z",
+    "display_text_range": [
+      0,
+      67
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T17:09:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129609057938141211"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "808404152669925376",
+          "start": 3,
+          "username": "larpxxl"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/XM8SplY9Bo",
+          "end": 67,
+          "expanded_url": "https://x.com/larpxxl/status/2129362128251556208/photo/1",
+          "media_key": "3_2129362009443405824",
+          "start": 44,
+          "url": "https://t.co/XM8SplY9Bo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129609057938141211",
+    "lang": "pt",
+    "media_metadata": [
+      {
+        "media_key": "3_2129362009443405824"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 283
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129362128251556208",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @larpxxl: meu sonho usar essa com alguém https://t.co/XM8SplY9Bo"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 834,
+        "media_key": "3_2129362009443405824",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY0DdzsWEAAjNuN.jpg",
+        "width": 735
+      },
+      {
+        "height": 836,
+        "media_key": "3_2129362028175175680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HY0De5eWMAASBXq.jpg",
+        "width": 735
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129362009443405824"
+          ],
+          "media_source_tweet_id": [
+            "2129362128251556208"
+          ]
+        },
+        "author_id": "1967234748704862208",
+        "conversation_id": "2129609057938141211",
+        "created_at": "2026-12-06T16:09:00.000Z",
+        "display_text_range": [
+          0,
+          67
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T17:09:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129609057938141211"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "808404152669925376",
+              "start": 3,
+              "username": "larpxxl"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/XM8SplY9Bo",
+              "end": 67,
+              "expanded_url": "https://x.com/larpxxl/status/2129362128251556208/photo/1",
+              "media_key": "3_2129362009443405824",
+              "start": 44,
+              "url": "https://t.co/XM8SplY9Bo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129609057938141211",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2129362009443405824"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 283
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129362128251556208",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @larpxxl: meu sonho usar essa com alguém https://t.co/XM8SplY9Bo"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129362009443405824",
+            "3_2129362028175175680"
+          ]
+        },
+        "author_id": "808404152669925376",
+        "conversation_id": "2129362128251556208",
+        "created_at": "2026-12-05T23:47:47.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T00:47:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129362128251556208"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XM8SplY9Bo",
+              "end": 54,
+              "expanded_url": "https://x.com/larpxxl/status/2129362128251556208/photo/1",
+              "media_key": "3_2129362009443405824",
+              "start": 31,
+              "url": "https://t.co/XM8SplY9Bo"
+            },
+            {
+              "display_url": "pic.x.com/XM8SplY9Bo",
+              "end": 54,
+              "expanded_url": "https://x.com/larpxxl/status/2129362128251556208/photo/2",
+              "media_key": "3_2129362028175175680",
+              "start": 31,
+              "url": "https://t.co/XM8SplY9Bo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129362128251556208",
+        "lang": "pt",
+        "media_metadata": [
+          {
+            "media_key": "3_2129362009443405824"
+          },
+          {
+            "media_key": "3_2129362028175175680"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 398,
+          "impression_count": 23978,
+          "like_count": 1769,
+          "quote_count": 9,
+          "reply_count": 13,
+          "retweet_count": 283
+        },
+        "reply_settings": "everyone",
+        "text": "meu sonho usar essa com alguém https://t.co/XM8SplY9Bo"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 不聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 56,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 81,
+                "start": 72,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 97,
+                "start": 87,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2129609057938141211",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1765,
+          "following_count": 1065,
+          "like_count": 8405,
+          "listed_count": 1,
+          "media_count": 193,
+          "tweet_count": 3518
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-12-12T20:12:24.000Z",
+        "description": "random falando coisas random",
+        "id": "808404152669925376",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129421781698322476",
+        "name": "larp",
+        "pinned_tweet_id": "2125213272118890843",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/808404152669925376/1795825762",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2128953951718416384/FtfcyOG0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 495,
+          "following_count": 372,
+          "like_count": 9452,
+          "listed_count": 0,
+          "media_count": 46,
+          "tweet_count": 1104
+        },
+        "url": "",
+        "username": "larpxxl",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2129213703908458993",
+    "created_at": "2026-12-06T03:38:26.000Z",
+    "display_text_range": [
+      13,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T04:38:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129420172788445317"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1944926242177998849",
+          "start": 0,
+          "username": "Gastric0820"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129420172788445317",
+    "in_reply_to_user_id": "1944926242177998849",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129213703908458993",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Gastric0820 盘点那些我最期待更新的女孩"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1157,
+        "media_key": "3_2129213694190174208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYx8kuUaQAAWQlB.jpg",
+        "width": 1170
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2129213703908458993",
+        "created_at": "2026-12-06T03:38:26.000Z",
+        "display_text_range": [
+          13,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T04:38:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129420172788445317"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1944926242177998849",
+              "start": 0,
+              "username": "Gastric0820"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129420172788445317",
+        "in_reply_to_user_id": "1944926242177998849",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129213703908458993",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Gastric0820 盘点那些我最期待更新的女孩"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2129213694190174208"
+          ]
+        },
+        "author_id": "1944926242177998849",
+        "conversation_id": "2129213703908458993",
+        "created_at": "2026-12-05T13:58:00.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-05T14:58:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129213703908458993"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Zvk7PKTXhv",
+              "end": 49,
+              "expanded_url": "https://x.com/Gastric0820/status/2129213703908458993/photo/1",
+              "media_key": "3_2129213694190174208",
+              "start": 26,
+              "url": "https://t.co/Zvk7PKTXhv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129213703908458993",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2129213694190174208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 14,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我漂染完 头发更炸了(ﾉωヾ)\n不过今天是四眼怪😈 https://t.co/Zvk7PKTXhv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 不聊黄不线下 喜欢有礼貌的人 查成分回关 骂我请带双亲火化证明\n发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 56,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 81,
+                "start": 72,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 97,
+                "start": 87,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2129420172788445317",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1764,
+          "following_count": 1065,
+          "like_count": 8347,
+          "listed_count": 1,
+          "media_count": 191,
+          "tweet_count": 3501
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-15T01:05:41.000Z",
+        "description": "分享日常和碎碎念…",
+        "id": "1944926242177998849",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2129213703908458993",
+        "name": "妒性",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1944926242177998849/1783499510",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129031605662662656/S6kyhoFD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16,
+          "following_count": 5,
+          "like_count": 792,
+          "listed_count": 0,
+          "media_count": 13,
+          "tweet_count": 132
+        },
+        "url": "",
+        "username": "Gastric0820",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

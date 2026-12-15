@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2113836328777568518",
+    "created_at": "2026-10-24T06:04:41.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T07:04:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113874300990296504"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1731664963276832768",
+          "start": 0,
+          "username": "needy4love0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113874300990296504",
+    "in_reply_to_user_id": "1731664963276832768",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113840822299025655",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@needy4love0 嘿嘿😼"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2113836328777568518",
+        "created_at": "2026-10-24T06:04:41.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T07:04:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113874300990296504"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1731664963276832768",
+              "start": 0,
+              "username": "needy4love0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113874300990296504",
+        "in_reply_to_user_id": "1731664963276832768",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113840822299025655",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@needy4love0 嘿嘿😼"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1731664963276832768",
+        "conversation_id": "2113836328777568518",
+        "created_at": "2026-10-24T03:51:39.000Z",
+        "display_text_range": [
+          11,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T04:51:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113840822299025655"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1967234748704862208",
+              "start": 0,
+              "username": "yuri__ono"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113840822299025655",
+        "in_reply_to_user_id": "1967234748704862208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113836328777568518",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuri__ono 好温柔的一张"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2113874300990296504",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1675,
+          "following_count": 1023,
+          "like_count": 6752,
+          "listed_count": 1,
+          "media_count": 162,
+          "tweet_count": 2994
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-04T13:21:34.000Z",
+        "description": "二旬老人| ISTP |散利痛梦女 \n废物/败类/无素质者/厌人症间歇性复发患者/无操作无意识无手法农玩家/软辅玩家/爱我请给我打钱/求地球ol无痛退游教程/求无痛摆脱哥布林建模教程/求无痛财富自由教程\n 0.0 这里什么都没有。不用进来。",
+        "id": "1731664963276832768",
+        "is_identity_verified": false,
+        "location": "🚪9999999999比特币 纯绿",
+        "most_recent_tweet_id": "2113840822299025655",
+        "name": "对乙酰氨基酚",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1731664963276832768/1781629698",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2066930767603855360/xxK1LNP0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 88,
+          "following_count": 42,
+          "like_count": 13402,
+          "listed_count": 0,
+          "media_count": 229,
+          "tweet_count": 2980
+        },
+        "url": "",
+        "username": "needy4love0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

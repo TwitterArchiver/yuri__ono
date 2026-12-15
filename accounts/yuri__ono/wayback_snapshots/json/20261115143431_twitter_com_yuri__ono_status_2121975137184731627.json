@@ -1,0 +1,227 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2121975137184731627",
+    "created_at": "2026-11-15T14:34:31.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T15:34:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121975137184731627"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/k3iller_bre/st…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/k3iller_bre/status/2121725305748328737",
+          "start": 11,
+          "url": "https://t.co/TcNETAnwUk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121975137184731627",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121725305748328737",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我从来没见过这种比喻 https://t.co/TcNETAnwUk"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2121975137184731627",
+        "created_at": "2026-11-15T14:34:31.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T15:34:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121975137184731627"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/k3iller_bre/st…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/k3iller_bre/status/2121725305748328737",
+              "start": 11,
+              "url": "https://t.co/TcNETAnwUk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121975137184731627",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121725305748328737",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我从来没见过这种比喻 https://t.co/TcNETAnwUk"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1464737234834407427",
+        "conversation_id": "2121725305748328737",
+        "created_at": "2026-11-14T22:01:47.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T23:01:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121725305748328737"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121725305748328737",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6684,
+          "impression_count": 1804631,
+          "like_count": 122947,
+          "quote_count": 537,
+          "reply_count": 306,
+          "retweet_count": 10552
+        },
+        "reply_settings": "everyone",
+        "text": "It’s so goddamn cold in my room you would think Elsa was in here playing with her pussy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2121975137184731627",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1753,
+          "following_count": 1056,
+          "like_count": 7598,
+          "listed_count": 1,
+          "media_count": 172,
+          "tweet_count": 3197
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-27T23:26:07.000Z",
+        "description": "I don’t play about Namjoon, BTS, and Beyoncé",
+        "id": "1464737234834407427",
+        "is_identity_verified": false,
+        "location": "rkive | 20 | she/her | black",
+        "most_recent_tweet_id": "2121969716038435090",
+        "name": "BREE⁷ is having fun",
+        "pinned_tweet_id": "2121725305748328737",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1464737234834407427/1793631105",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111464174094086145/0yApTueg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 273,
+          "following_count": 174,
+          "like_count": 51159,
+          "listed_count": 1,
+          "media_count": 1146,
+          "tweet_count": 6986
+        },
+        "url": "",
+        "username": "k3iller_bre",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

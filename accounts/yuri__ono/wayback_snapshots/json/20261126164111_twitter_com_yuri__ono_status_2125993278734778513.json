@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2125949569834041574",
+    "created_at": "2026-11-26T16:41:11.000Z",
+    "display_text_range": [
+      8,
+      22
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T17:41:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125993278734778513"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2098088327769477121",
+          "start": 0,
+          "username": "sg6ul6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125993278734778513",
+    "in_reply_to_user_id": "2098088327769477121",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125949569834041574",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@sg6ul6 我都逃到这里了老婆龙怎么还在"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 24895,
+        "height": 960,
+        "media_key": "13_2125949453991346177",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125949453991346177/img/YSvvioUc0z6geipI.jpg",
+        "public_metrics": {
+          "view_count": 1349
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125949453991346177/vid/avc1/320x564/zROW08IIozEbgQHE.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125949453991346177/vid/avc1/480x846/hCCL04i1rfErg8IP.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2125949453991346177/vid/avc1/544x960/kunqm5XEx4RSE1jR.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2125949453991346177/pl/RpYO3CA-16SG8pbT.m3u8"
+          }
+        ],
+        "width": 544
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2125949569834041574",
+        "created_at": "2026-11-26T16:41:11.000Z",
+        "display_text_range": [
+          8,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T17:41:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125993278734778513"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2098088327769477121",
+              "start": 0,
+              "username": "sg6ul6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125993278734778513",
+        "in_reply_to_user_id": "2098088327769477121",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125949569834041574",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@sg6ul6 我都逃到这里了老婆龙怎么还在"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2125949453991346177"
+          ]
+        },
+        "author_id": "2098088327769477121",
+        "conversation_id": "2125949569834041574",
+        "created_at": "2026-11-26T13:47:30.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T14:47:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125949569834041574"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YUWIEbnZEz",
+              "end": 31,
+              "expanded_url": "https://x.com/sg6ul6/status/2125949569834041574/video/1",
+              "media_key": "13_2125949453991346177",
+              "start": 8,
+              "url": "https://t.co/YUWIEbnZEz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125949569834041574",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2125949453991346177"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 4780,
+          "like_count": 28,
+          "quote_count": 1,
+          "reply_count": 20,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "他妈的笑死我了 https://t.co/YUWIEbnZEz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2125993278734778513",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1759,
+          "following_count": 1061,
+          "like_count": 7977,
+          "listed_count": 1,
+          "media_count": 180,
+          "tweet_count": 3343
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-10T16:37:10.000Z",
+        "description": "骂我的一律死全家 不接受任何反驳 因为我卡父母 不回复任何辱骂攻击我的言论",
+        "id": "2098088327769477121",
+        "is_identity_verified": false,
+        "location": "🚪128只回复口令",
+        "most_recent_tweet_id": "2125991415427834083",
+        "name": "心情",
+        "pinned_tweet_id": "2125968649517408539",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098088327769477121/1791892072",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2125845831055978496/OwM1ctMz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 362,
+          "following_count": 5,
+          "like_count": 109,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 113
+        },
+        "url": "",
+        "username": "sg6ul6",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

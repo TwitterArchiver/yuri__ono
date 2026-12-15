@@ -1,0 +1,242 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1967234748704862208",
+    "conversation_id": "2124117533087432948",
+    "created_at": "2026-11-22T02:28:16.000Z",
+    "display_text_range": [
+      12,
+      113
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T03:28:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124329085908504913"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2113916419712937984",
+          "start": 0,
+          "username": "LiMingooo1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124329085908504913",
+    "in_reply_to_user_id": "2113916419712937984",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124306048680952152",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LiMingooo1 emm把全平台拉黑不要留狗洞然后去干点别的事情吧 这种情况确实好难受 我之前刷到一个视频是说被分手的人反而可以直接离开因为他们已经得到了分手这个结果反而是提分手的人完全走不出来 是不是积攒的情绪太多了啊"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1967234748704862208",
+        "conversation_id": "2124117533087432948",
+        "created_at": "2026-11-22T02:28:16.000Z",
+        "display_text_range": [
+          12,
+          113
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T03:28:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124329085908504913"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2113916419712937984",
+              "start": 0,
+              "username": "LiMingooo1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124329085908504913",
+        "in_reply_to_user_id": "2113916419712937984",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124306048680952152",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LiMingooo1 emm把全平台拉黑不要留狗洞然后去干点别的事情吧 这种情况确实好难受 我之前刷到一个视频是说被分手的人反而可以直接离开因为他们已经得到了分手这个结果反而是提分手的人完全走不出来 是不是积攒的情绪太多了啊"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2113916419712937984",
+        "conversation_id": "2124117533087432948",
+        "created_at": "2026-11-22T00:56:44.000Z",
+        "display_text_range": [
+          11,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T01:56:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124306048680952152"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1967234748704862208",
+              "start": 0,
+              "username": "yuri__ono"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124306048680952152",
+        "in_reply_to_user_id": "1967234748704862208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124117533087432948",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@yuri__ono 怎么办啊我提的分手，我确实对她失望了，但我一直忘不了她"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-09-14T14:31:42.000Z",
+        "description": "欢迎互fo 11年 当朋友圈刷 发碎碎念 喜欢有礼貌的人 不聊黄不线下 喜欢有礼貌的人 查成分回关 发泄号@Yuri__ovo 防炸小号：@Yuri_TvT\n喜欢的人：@fanbaqy1l",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 63,
+                "start": 53,
+                "username": "Yuri__ovo"
+              },
+              {
+                "end": 78,
+                "start": 69,
+                "username": "Yuri_TvT"
+              },
+              {
+                "end": 94,
+                "start": 84,
+                "username": "fanbaqy1l"
+              }
+            ]
+          }
+        },
+        "id": "1967234748704862208",
+        "is_identity_verified": false,
+        "location": "你又来看我啦(*･ω･)ﾉ 今天开心吗",
+        "most_recent_tweet_id": "2124329085908504913",
+        "name": "yuri",
+        "pinned_tweet_id": "2020195394265969020",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1967234748704862208/1758988593",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2061096463300722689/xs50LU9B_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1746,
+          "following_count": 1054,
+          "like_count": 7823,
+          "listed_count": 1,
+          "media_count": 174,
+          "tweet_count": 3265
+        },
+        "url": "",
+        "username": "yuri__ono",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-24T08:54:45.000Z",
+        "description": "",
+        "id": "2113916419712937984",
+        "is_identity_verified": false,
+        "location": "朝鲜",
+        "most_recent_tweet_id": "2124318125017670029",
+        "name": "冷面杀手",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113916419712937984/1795253709",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123983715244343296/Y6VE7SCF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 4,
+          "like_count": 45,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 113
+        },
+        "url": "",
+        "username": "LiMingooo1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
